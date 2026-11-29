@@ -342,7 +342,7 @@
    "n": "kgksEORAUiIBQVn+RNkMqJaPbELG/fVZQN7j69pzYyrqw2qEPXgcFT5luBFbrEhr2O3116lwP179B6bVrqWLWxB+uz2Up86ZOId6IXF6FlpnlwxCQeB/Q1KIYd3Oj44IP2g/kTFPGzX8eplAafTwLkDiY5wM",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -993,12 +993,12 @@
    }
   }
  },
- "all_checked_at": "2026-11-29 10:50",
+ "all_checked_at": "2026-11-29 11:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-11-29 10",
+ "hourly_last": "2026-11-29 11",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1478,7 +1478,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-11-29 10:30",
+  "bucket": "2026-11-29 11:00",
   "last_ts": 1795910729,
   "seen": [
    "2126658251366531222",
