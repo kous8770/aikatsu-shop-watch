@@ -124,7 +124,7 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
+    "1": "カード切れ停止中",
     "2": "オフライン",
     "3": "オフライン",
     "4": "オフライン"
@@ -309,7 +309,7 @@
    "n": "DX2/YiUppuENyj9KxNByhjEZib2vNNUYnmnVYRUyzLJ8tXVzCC0WJcQP8jZCObYCBGk2HVTvf1QdARNWjwEFJREB/Gyd6Tnr/Nvc1LBm5qKYl6lhtE6bFFg=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "5aacc756aa9869b1": {
@@ -342,7 +342,7 @@
    "n": "kgksEORAUiIBQVn+RNkMqJaPbELG/fVZQN7j69pzYyrqw2qEPXgcFT5luBFbrEhr2O3116lwP179B6bVrqWLWxB+uz2Up86ZOId6IXF6FlpnlwxCQeB/Q1KIYd3Oj44IP2g/kTFPGzX8eplAafTwLkDiY5wM",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -973,7 +973,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "fd78124ef5c6d41b": {
@@ -993,7 +993,7 @@
    }
   }
  },
- "all_checked_at": "2026-11-29 12:00",
+ "all_checked_at": "2026-11-29 12:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1113,6 +1113,9 @@
     "3": "１弾・１弾",
     "4": "１弾・１弾"
    },
+   "kire_mark": [
+    "1"
+   ],
    "listed": true,
    "m": {
     "1": "2026-11-25 09:23:04",
@@ -1124,7 +1127,7 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "オフライン",
+    "1": "カード切れ停止中",
     "2": "オフライン",
     "3": "オフライン",
     "4": "オフライン"
@@ -1476,13 +1479,13 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "q": "80eef005f12067ba",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   }
  },
  "yrt": {
-  "bucket": "2026-11-29 12:00",
-  "last_ts": 1795910729,
+  "bucket": "2026-11-29 12:30",
+  "last_ts": 1795918255,
   "seen": [
    "2126658251366531222",
    "2126582890255512056",
@@ -1523,6 +1526,7 @@
    "2121394303859847268",
    "2121175179795841037",
    "2121166550996746342",
+   "2126861432818155957",
    "2126548869026889841",
    "2126523832370618821",
    "2126522434316857573",
@@ -1561,7 +1565,6 @@
    "2119313922813767754",
    "2119238453942751702",
    "2119107396996137180",
-   "2118974927156150642",
    "2121060061049164205",
    "2120704764686340275",
    "2118858049586966904",
@@ -1607,6 +1610,7 @@
    "2121899068297519578",
    "2121781838029169119",
    "2121640022764114271",
+   "2118974927156150642",
    "2118149389625815179",
    "2126621961002561948",
    "2126827449610809361",
