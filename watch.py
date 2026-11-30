@@ -50,6 +50,8 @@ STATUS_LOG_PREFS = [x.strip() for x in os.environ.get("STATUS_LOG_PREFS", "愛�
 # Yahoo! リアルタイム検索（X の投稿）で、見張っている地域の「アイカツ」の投稿を昼の 30 分ごとに拾う。
 # 地域の言葉は公開のログに出ないよう Secrets の YRT_WORDS に入れる（カンマか改行区切り）
 YRT_WORDS = [w.strip() for w in re.split(r"[,\n、]", os.environ.get("YRT_WORDS", "")) if w.strip()]
+# ファンの投稿（地域の言葉で当たったもの、📣）も拾うか。2026-11-30 にユーザーの希望で止めた（店の公式だけ）。拾うなら YRT_FAN=1
+YRT_FAN = os.environ.get("YRT_FAN") == "1"
 YRT_ACCOUNTS = [a.strip().lstrip("@") for a in re.split(r"[,\n、\s]+", os.environ.get("YRT_ACCOUNTS", "")) if a.strip()]   # 店の公式 X アカウント（Secrets）
 YRT_URL = "https://search.yahoo.co.jp/realtime/search"
 YRT_SKIP = re.compile(r"譲|求|交換|買取|取引|定価|送料|ガチャ|ガシャポン|チャーム|ヘアコーム|缶バッジ|アクスタ|アクリル")
@@ -348,7 +350,7 @@ def log_all_status(state, checked_at, watched):
 def yrt_check(state, now, quiet):
     """Yahoo! リアルタイム検索で「アイカツ（地域の言葉のどれか）」を 1 回だけ検索し、前回より新しい投稿の行を返す。
     昼（夜の時間帯の外）の 30 分ごとに 1 回だけ。最初の回は基準にするだけ。読めなくても見張りは止めない。"""
-    if not (YRT_WORDS or YRT_ACCOUNTS) or quiet:
+    if not ((YRT_WORDS and YRT_FAN) or YRT_ACCOUNTS) or quiet:
         return []
     bucket = now.strftime("%Y-%m-%d %H") + (":00" if now.minute < 30 else ":30")
     y = state.setdefault("yrt", {})
@@ -358,7 +360,7 @@ def yrt_check(state, now, quiet):
     # 店の公式アカウント（10 件ずつまとめて）の「アイカツ」の投稿と、地域の言葉がある「アイカツ」の投稿
     queries = [("store", "アイカツ (" + " OR ".join("ID:" + a for a in YRT_ACCOUNTS[i:i + 10]) + ")")
                for i in range(0, len(YRT_ACCOUNTS), 10)]
-    if YRT_WORDS:
+    if YRT_WORDS and YRT_FAN:
         queries.append(("area", "アイカツ (" + " OR ".join(YRT_WORDS) + ")"))
     got = []   # (種類, 投稿)
     for qi, (kind, query) in enumerate(queries):
