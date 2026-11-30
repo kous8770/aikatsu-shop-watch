@@ -718,7 +718,7 @@
    "n": "KrZpO8nMQRiMgwnCYUor6FzDdo9XOpL1bhjlPE3k4qHJfAYqMy/wV8yrPBMu+IoK4Qbb21XJgITmMUhWhAOzlAfT0YxWgy/z0D9sC311tD4WQP3kuTYL0as=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -816,7 +816,7 @@
    }
   },
   "ca45625e1f6f733f": {
-   "listed": true,
+   "listed": false,
    "n": "nAeR5kIrE65qe/V50C0I+zKaa+Zxg/xQPQFnHfbF7V3Mo4djMlgScG9mnaQtDWOVDQRi5RJBSbqNrIZ+4/FOtBG/yf/jzLn2lipG+baCNG4HXc0=",
    "p": "愛知県",
    "s": {
@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-11-30 12:20",
+ "all_checked_at": "2026-11-30 12:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1496,7 +1496,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-11-30 12:00",
+  "bucket": "2026-11-30 12:30",
   "last_ts": 1796000015,
   "seen": [
    "2127204360358932522",
@@ -1538,6 +1538,7 @@
    "2121458814876864784",
    "2121394303859847268",
    "2121175179795841037",
+   "2126876087263379741",
    "2126861432818155957",
    "2126548869026889841",
    "2126523832370618821",
