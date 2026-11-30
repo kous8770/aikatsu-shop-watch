@@ -38,7 +38,7 @@
    "n": "0ZJ5ShKCD4qaTDXQ0OVjnuuzVu+UAdRGwOE3ANugdJicxO89KZQFgcVQGKst0PJ1K2t/EzQPzc0/qqVhOH7O6OjJLmm7yB59HUXr7Ab5Rq79MxskwkCwYINtIinoIUYqKPLxi2Y4Pw==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -947,7 +947,7 @@
    "n": "HeK78Fl7QfJ4rgGzsXMl2ew9YjE1zDcO1VebifX9aIMer2JGlyZ5uEvrgAy0V8cPTNy+TOqXrqxrGf3LvikAI45Lr1jAdLJyr0rfugb8CtlqshAklK6krq6VgeIBRt0yK7YTWfLQSQ0X+lNx+nz4H9SwUUyO1g==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "f7e4190e4845b1aa": {
@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-11-30 17:10",
+ "all_checked_at": "2026-11-30 17:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
