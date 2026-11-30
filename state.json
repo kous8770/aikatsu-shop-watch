@@ -240,7 +240,7 @@
    }
   },
   "44626375397636ac": {
-   "listed": true,
+   "listed": false,
    "n": "VE/D5xc2o0tykC1nxDlb2Z+lNd3AhO3Gehd6wY13TTO3X/dgL2iYbM+Gl9b3pD/LGPH9NPJ80c475hv7eRJeMZGuHQmnvCoyKtVorBu8xXNez1Rj+O4VzAA=",
    "p": "岐阜県",
    "s": {
@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-11-30 14:40",
+ "all_checked_at": "2026-11-30 14:49",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1200,7 +1200,7 @@
    "m": {
     "1": "2026-11-24 17:23:03"
    },
-   "miss": 0,
+   "miss": 1,
    "n": "VE/D5xc2o0tykC1nxDlb2Z+lNd3AhO3Gehd6wY13TTO3X/dgL2iYbM+Gl9b3pD/LGPH9NPJ80c475hv7eRJeMZGuHQmnvCoyKtVorBu8xXNez1Rj+O4VzAA=",
    "q": "277bd131f15abc71",
    "s": {
