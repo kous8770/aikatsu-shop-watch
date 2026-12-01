@@ -53,7 +53,7 @@
    }
   },
   "10d6205b1199c633": {
-   "listed": false,
+   "listed": true,
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "p": "愛知県",
    "s": {
@@ -160,7 +160,7 @@
    "n": "RtSMK7Mz5/McamD5RxyXaiOY/JdbR7auXudg8Wyq/b95EkLxkPsM0qV/j+KDXtq7uK+qKgjOmwS4R73jnzz4Ju5ONJZGryDrOLhVrk5UeQsqn3AwEbZwp20=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "31b9dffe2107f37f": {
@@ -630,8 +630,8 @@
    "n": "BqwDpLXmtizNos9rHOW/vcuu4il4rDfj5ob6QTLAw+D6dR4tdEVQ5/7pNx2yZyhtXGJsIyX/DJy2dirAf/eY3tHfEcYprc+ckrkyQ/ZZ/ZNuET1YOZh623BmUcOHxNDkOIZKFdKzYffdBNd8aQ==",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "aae49bfb2df02881": {
@@ -1009,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-01 21:20",
+ "all_checked_at": "2026-12-01 21:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1053,12 +1053,11 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-11-29 00:50",
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-24 18:03:04"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "q": "81fa11d56fb606ae",
    "s": {
@@ -1066,7 +1065,7 @@
    },
    "wait_run": {
     "before": "2026-11-24 18:03:04",
-    "since": "2026-11-29 00:20"
+    "since": "2026-12-01 21:30"
    }
   },
   "17efcfafbc50d2b9": {
@@ -1153,7 +1152,7 @@
    "n": "RtSMK7Mz5/McamD5RxyXaiOY/JdbR7auXudg8Wyq/b95EkLxkPsM0qV/j+KDXtq7uK+qKgjOmwS4R73jnzz4Ju5ONJZGryDrOLhVrk5UeQsqn3AwEbZwp20=",
    "q": "77599115702c3ced",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "3a7e2dcab9ee9fa8": {
@@ -1497,7 +1496,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-01 21:00",
+  "bucket": "2026-12-01 21:30",
   "last_ts": 1796082065,
   "seen": [
    "2127548502284910637",
