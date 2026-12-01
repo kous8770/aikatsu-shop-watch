@@ -74,7 +74,7 @@
    "p": "岐阜県",
    "s": {
     "1": "カード切れ停止中",
-    "2": "稼働中"
+    "2": "オフライン"
    }
   },
   "1c5acdd156e549ff": {
@@ -301,7 +301,7 @@
    "n": "zTFCLJTS6Ne5BSx3ayFjEpd7Lhf0tyw6wEEcPrKhlmmCxovU9L/egqVcgUvxq3+5UjGQO/rBNaNs6qZTOA+YrRtA",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "54cee7cf0f87125d": {
@@ -494,7 +494,7 @@
    "n": "sSPRFE9uS4EEOLOia+YU5qqXz6PNzGg9oWRBMA9i5nQENe2BP+LCBxZontoweuc+ZJe3wKBQQgWpMxn6ecRcp4Gcs3IkzjiEjpO4UBjF1hVWPmpR/Be+X0b+hF5S3dlF2KoEsM2G6gEiBPnI5kQ=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -920,7 +920,7 @@
    "n": "HjZjDNYiJbmDlGgHPUgPvbVWrpO+pko8AZN+whGNCE/YbHDEvyC3kQo2QBxvY5Obmp0om4T4RPoT5uuPy7XO52jXoIx5zbC2W6i1HQywYLDZhk9pMnU8x7tngQo9WaCOdjAE",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "e9481aff494e620c": {
@@ -1009,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-01 20:40",
+ "all_checked_at": "2026-12-01 20:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
