@@ -21,8 +21,8 @@
    "n": "3Bo+jUZxbkSJN3UoX7c/Ss03HRHLxBNvMgoqvoMoeZbvsslh+w+9ro8fipaXmyzImvkEf6qrfmgcCqOWXei4Ou0KGFhPa58czKaXa5XHlrEq4dR40MkuWPpFtCTWz9SpZPfIhWP2BIXq1UnBj26jiz0yk4SoFpWrOqIOeSZtGJ+/q7SGqrTvEehKTE1VTrTpihRimiqadRJ2lxZnsslJsicvqBJHSCE=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "05cc5cf3178c4adc": {
@@ -133,10 +133,10 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン",
-    "4": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中",
+    "3": "稼働中",
+    "4": "稼働中"
    }
   },
   "2c7aa8251e9ed67a": {
@@ -302,7 +302,7 @@
    "n": "zTFCLJTS6Ne5BSx3ayFjEpd7Lhf0tyw6wEEcPrKhlmmCxovU9L/egqVcgUvxq3+5UjGQO/rBNaNs6qZTOA+YrRtA",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "54cee7cf0f87125d": {
@@ -599,7 +599,7 @@
    "n": "xAl2N5qoDpScFuwN/JG70wsRAlx2qS9nRWnoA1OoQRQ91E1Qa3YORb+5oaiFfvS120hiCfkk4WeLnJgmyag9izgEeqFqOOSomOTANDv+bySyc1yEqBlZ9L7WbrmbuT8HWnGeDxQuww==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "a036d3550f03d502": {
@@ -863,7 +863,7 @@
    "n": "6vOb4Qp0uwLrnbSy5RFEudm2DdJBdq55N7+KNMO2dDzo++jEpZchhUexBhVKeI0qPt3kZKVrllrqZrqnsCGwNp5xLp9rj6dg3ha+DZPIwQsR0fBYChaq0FA+TE8KW1GlnOkrvP2RcJcQlYWs",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "d8ad0614864618ba": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-02 09:10",
+ "all_checked_at": "2026-12-02 09:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1136,10 +1136,10 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン",
-    "4": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中",
+    "3": "稼働中",
+    "4": "稼働中"
    }
   },
   "30b03e5702eb6f69": {
