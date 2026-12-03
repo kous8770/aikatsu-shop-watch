@@ -5,7 +5,7 @@
    "n": "t87tW1fgTrrjg56r706r8ji9Cc5AmDYvMavNa/ACYrpFMS4o7KSYiyL/zDTK57xQbrm6PT42LdoYvEaN6PBlqhPwtgP/T8EpIoO7KLj2UKsktvUsHCHP4LZ8yYvJcqJXSJhEnNbCPzljANixMrXB5ng6/kN+wjg0",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "03652f129abd40ae": {
@@ -65,7 +65,7 @@
    "n": "doN9zjIbrR+cITZpzER8OVoXUJglT0XzMJBZZ+nR+pig0j5BWVbWFgcmwAH5xreTVwkuqrola7tXRqj4PaE65cj3UXewyKUUfIOPdtQZO5LnjXppgAjWl4Mc+MBHeNH7A1xYzZd1J7ZSZsQRfAOMn7s=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "1c326c9c67967ea7": {
@@ -168,7 +168,7 @@
    "n": "qNtyHgTtyDMMS/LIAer7aMNywAphzhrgsY1rLCmMkhp89DbZWQT9m1Vta2jY2Iw9KtRqtur70ATv7OJ2YfXpMwbHzNN0wkim66rDgZDGelnku7bzf79/fcg252hRALN4IlM=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "3366c07e20f06dc8": {
@@ -184,7 +184,7 @@
    "n": "U04wIW7TpeqLQ/s8hXp1GT9t6cGsujfNsU/MRRxOdXbhN+97jwIRqs3AcN6MxU/H9E7vAGlnL/25GN8yqlT1Dpz+e5leyTHPHQ==",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "36d9c6fa4fc89669": {
@@ -192,7 +192,8 @@
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "39b7bad74341449c": {
@@ -341,7 +342,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "稼働中"
+    "2": "オフライン"
    }
   },
   "62ed288e12decb29": {
@@ -408,7 +409,7 @@
    "n": "d44mcBvYngZlm2TwONKgc2NZBQK+dg100XWiJXATztvzwmhT21WIT4jD9bK7ssINCXmgwuHJexPivv4LUYg8yjo3c0wgMwA1usfoPKOBLh+C913WIZNVC3Nw4+BFsOJ0TilGNxINQqL4mQfqSqPOoQWJVQYlUyd8WoQ=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "オフライン"
    }
   },
@@ -531,7 +532,7 @@
    }
   },
   "9230a9ef225928a4": {
-   "listed": true,
+   "listed": false,
    "n": "XuCN5yEkwx1VrbrrFlNjm8noBt7I6exIsZuWUBCm96o6o6uZGnOSh+HZ09+WgffLW3bs8sjahDtSnC1JQG0OsavkKW3p3wWOaGnXPh8VebaZoWc=",
    "p": "岐阜県",
    "s": {
@@ -682,7 +683,7 @@
    "p": "岐阜県",
    "s": {
     "1": "オフライン",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "b261a85e237778a0": {
@@ -724,7 +725,7 @@
    "n": "k454gbYUbOqYTIzh+i2/a6dCo9R4kqLgPcmNpI8Gt27GkvYcxL3gp06LxMC0qgG7PmeoExDGXneCo83kIuccTSXvsAk3QQ1BUv8FqlaZxPKavOL5wlWpzzX4kpBDvy9aLe3uV3RJA+M6rcMKlD1+ii6TQmDPH8cp8/wL",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "ba38aabac68aad91": {
@@ -884,7 +885,8 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "稼働中",
+    "3": "オフライン"
    }
   },
   "e196d1f51636f89c": {
@@ -926,7 +928,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "ead0688295b2933b": {
@@ -1006,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-03 22:10",
+ "all_checked_at": "2026-12-03 22:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1014,7 +1016,26 @@
  "hourly_last": "2026-12-03 21",
  "no_time": "2026-11-25 14:00",
  "pending": [],
- "pending_all": [],
+ "pending_all": [
+  [
+   "2026-12-03 22:20",
+   "74d07ff1fdee68c8",
+   "1",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-03 22:20",
+   "17efcfafbc50d2b9",
+   "1",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ]
+ ],
  "queries": [
   "277bd131f15abc71",
   "80eef005f12067ba",
@@ -1077,7 +1098,7 @@
    "n": "doN9zjIbrR+cITZpzER8OVoXUJglT0XzMJBZZ+nR+pig0j5BWVbWFgcmwAH5xreTVwkuqrola7tXRqj4PaE65cj3UXewyKUUfIOPdtQZO5LnjXppgAjWl4Mc+MBHeNH7A1xYzZd1J7ZSZsQRfAOMn7s=",
    "q": "573e4cc571566eae",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "1c5acdd156e549ff": {
@@ -1258,7 +1279,7 @@
    "n": "d44mcBvYngZlm2TwONKgc2NZBQK+dg100XWiJXATztvzwmhT21WIT4jD9bK7ssINCXmgwuHJexPivv4LUYg8yjo3c0wgMwA1usfoPKOBLh+C913WIZNVC3Nw4+BFsOJ0TilGNxINQqL4mQfqSqPOoQWJVQYlUyd8WoQ=",
    "q": "9e6d0450cf492a7e",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "オフライン"
    }
   },
@@ -1314,7 +1335,7 @@
    "m": {
     "1": "2026-11-24 04:23:03"
    },
-   "miss": 0,
+   "miss": 1,
    "n": "XuCN5yEkwx1VrbrrFlNjm8noBt7I6exIsZuWUBCm96o6o6uZGnOSh+HZ09+WgffLW3bs8sjahDtSnC1JQG0OsavkKW3p3wWOaGnXPh8VebaZoWc=",
    "q": "085cc47680a3b8d8",
    "s": {
