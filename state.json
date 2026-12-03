@@ -481,7 +481,7 @@
    }
   },
   "86656f0de4d93f10": {
-   "listed": true,
+   "listed": false,
    "n": "dixUhP5iAJ5fdMIJm+6hiilX8i0gKV7IFfHCbwNsCaIlENLfj0wtOOom/+Xz8OAL6YPB6MZYth7LXC1icKOtcV0uJwMgqH8v/EC0rYCPboc4NGA=",
    "p": "愛知県",
    "s": {
@@ -1006,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-03 19:20",
+ "all_checked_at": "2026-12-03 19:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1510,7 +1510,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-03 19:00",
+  "bucket": "2026-12-03 19:30",
   "last_ts": 1796261075,
   "seen": [
    "2127922338541007264",
