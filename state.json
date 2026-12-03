@@ -135,7 +135,7 @@
    "s": {
     "1": "オフライン",
     "2": "オフライン",
-    "3": "オフライン",
+    "3": "稼働中",
     "4": "オフライン"
    }
   },
@@ -172,7 +172,7 @@
    }
   },
   "3366c07e20f06dc8": {
-   "listed": true,
+   "listed": false,
    "n": "Re6LKPhq5MXzw+RYjnafo0+I/1jyJ5Jnip/WUSuJVh+SRQWUSlDBikKgj4MyYGUws2txRy/s42o+DSonWw4+LyBAkgqz010Pbc200kVloIWC9tr3Z/rgyrLxD+Jvm0Kg/yOP7oV/m/mTEKdUVA==",
    "p": "愛知県",
    "s": {
@@ -211,7 +211,7 @@
    "p": "岐阜県",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "3b37135838a8795c": {
@@ -717,8 +717,7 @@
    "n": "KrZpO8nMQRiMgwnCYUor6FzDdo9XOpL1bhjlPE3k4qHJfAYqMy/wV8yrPBMu+IoK4Qbb21XJgITmMUhWhAOzlAfT0YxWgy/z0D9sC311tD4WQP3kuTYL0as=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "b7e4b74336213a3c": {
@@ -1009,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-03 11:10",
+ "all_checked_at": "2026-12-03 11:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1136,7 +1135,7 @@
    "s": {
     "1": "オフライン",
     "2": "オフライン",
-    "3": "オフライン",
+    "3": "稼働中",
     "4": "オフライン"
    }
   },
@@ -1170,7 +1169,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "3b37135838a8795c": {
