@@ -188,12 +188,11 @@
    }
   },
   "36d9c6fa4fc89669": {
-   "listed": false,
+   "listed": true,
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "39b7bad74341449c": {
@@ -1008,7 +1007,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-03 14:40",
+ "all_checked_at": "2026-12-03 14:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
