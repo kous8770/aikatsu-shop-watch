@@ -1006,12 +1006,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-03 17:50",
+ "all_checked_at": "2026-12-03 18:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-03 17",
+ "hourly_last": "2026-12-03 18",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1088,7 +1088,7 @@
    "m": {
     "1": "2026-11-25 09:43:35"
    },
-   "miss": 1,
+   "miss": 2,
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "q": "573e4cc571566eae",
    "s": {
@@ -1509,7 +1509,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-03 17:30",
+  "bucket": "2026-12-03 18:00",
   "last_ts": 1796261075,
   "seen": [
    "2127922338541007264",
