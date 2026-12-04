@@ -695,10 +695,12 @@ def main():
                 keep.pop("kire_mark", None)
             if restocked:
                 events.append({"kind": "restock", "k": k, "machines": restocked})
-            # 戻ったときに稼働中の台がなかった店：稼働中になったら、ここで復活として知らせる
+            # 戻ったときに稼働中の台がなかった店：昼に台が稼働中に変わったら、ここで復活として知らせる。
+            # 夜（0:20 のまとめ処理など）に付いた「稼働中」が朝まで残っているだけのときは知らせない（2026-12-04 に誤報が出た）
             wait = old.get("wait_run")
             if wait:
-                running = [no for no, x in now_s.items() if x == "稼働中"]
+                running = [no for no, x in now_s.items()
+                           if x == "稼働中" and old_s and old_s.get(no) not in (None, "稼働中")]
                 if running and not quiet:
                     events.append({"kind": "revived", "k": k, "before": wait.get("before", ""), "gap": None,
                                    "machines": [{"no": no, "after": ""} for no in running], "running": running, "late": True})
