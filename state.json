@@ -494,8 +494,7 @@
    "n": "sSPRFE9uS4EEOLOia+YU5qqXz6PNzGg9oWRBMA9i5nQENe2BP+LCBxZontoweuc+ZJe3wKBQQgWpMxn6ecRcp4Gcs3IkzjiEjpO4UBjF1hVWPmpR/Be+X0b+hF5S3dlF2KoEsM2G6gEiBPnI5kQ=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "8ce06207c9f7b748": {
@@ -917,7 +916,7 @@
    }
   },
   "e858ec646f65d13c": {
-   "listed": true,
+   "listed": false,
    "n": "HjZjDNYiJbmDlGgHPUgPvbVWrpO+pko8AZN+whGNCE/YbHDEvyC3kQo2QBxvY5Obmp0om4T4RPoT5uuPy7XO52jXoIx5zbC2W6i1HQywYLDZhk9pMnU8x7tngQo9WaCOdjAE",
    "p": "愛知県",
    "s": {
@@ -1010,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-04 19:20",
+ "all_checked_at": "2026-12-04 19:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1528,7 +1527,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-04 19:00",
+  "bucket": "2026-12-04 19:30",
   "last_ts": 1796261075,
   "seen": [
    "2127922338541007264",
