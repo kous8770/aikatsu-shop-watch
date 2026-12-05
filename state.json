@@ -48,7 +48,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中",
+    "2": "稼働中",
     "3": "稼働中"
    }
   },
@@ -261,7 +261,7 @@
    "n": "Z5hOjve6/8oDEapIxMbFvGLVf5Cpe15X9IM7fKyNEx+rlbGvOgwUrFBlM2jPy5cEC5brWp/3tReG6K9zAiEwrOy28xXtb9ch0DKS2rNUr6xY/SuKROTT5kbq89tdBXhJ65PXO7E7uaVMcVA=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "4d5ebac3bc1d5c31": {
@@ -774,11 +774,11 @@
    }
   },
   "c436e7cc2f39e8ee": {
-   "listed": false,
+   "listed": true,
    "n": "92drbrBXRvFalselR7BNwwWqVFVgGRvxyOAeda9QUR2CDOLHQ2iYViOiMOyb+RTv6ywCbbU5Qsks5YusiOHLswAJbh3aENtRnA==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "c4b0414079ae8fd0": {
@@ -823,11 +823,11 @@
    }
   },
   "d009c50cf3a0f33c": {
-   "listed": false,
+   "listed": true,
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -1010,7 +1010,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-05 14:10",
+ "all_checked_at": "2026-12-05 14:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1406,20 +1406,15 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-12-03 00:50",
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-23 10:03:25"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "q": "98504cca81d75840",
    "s": {
-    "1": "オフライン"
-   },
-   "wait_run": {
-    "before": "2026-11-23 10:03:25",
-    "since": "2026-12-03 00:20"
+    "1": "稼働中"
    }
   },
   "d3ce31f58e2c9144": {
