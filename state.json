@@ -1245,11 +1245,12 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "listed": true,
+   "gone_at": "2026-12-05 13:40",
+   "listed": false,
    "m": {
     "1": "2026-11-25 11:23:03"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "8rK5/nG9qFbfwghz6uTED7oZ0AE8YA52BlS449Kn5T+5AObTupw0Jte1ePPVUs4MBFUi8w20/J94aTzCyyq2/mBwo6PZDnkmJjK5b3JYvLfUqTGIUPkCLFYnPJmVDQ==",
    "q": "c23b06148c8c0a72",
    "s": {
