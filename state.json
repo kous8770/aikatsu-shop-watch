@@ -260,7 +260,7 @@
    "n": "Z5hOjve6/8oDEapIxMbFvGLVf5Cpe15X9IM7fKyNEx+rlbGvOgwUrFBlM2jPy5cEC5brWp/3tReG6K9zAiEwrOy28xXtb9ch0DKS2rNUr6xY/SuKROTT5kbq89tdBXhJ65PXO7E7uaVMcVA=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "4d5ebac3bc1d5c31": {
@@ -1009,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-05 20:28",
+ "all_checked_at": "2026-12-05 20:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1518,7 +1518,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-05 20:00",
+  "bucket": "2026-12-05 20:30",
   "last_ts": 1796455470,
   "seen": [
    "2129114676181291390",
