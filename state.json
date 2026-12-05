@@ -49,7 +49,7 @@
    "s": {
     "1": "オフライン",
     "2": "オフライン",
-    "3": "オフライン"
+    "3": "カード切れ停止中"
    }
   },
   "10d6205b1199c633": {
@@ -1010,12 +1010,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-05 10:50",
+ "all_checked_at": "2026-12-05 11:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-05 10",
+ "hourly_last": "2026-12-05 11",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1470,7 +1470,7 @@
    "m": {
     "1": "2026-11-25 11:43:04"
    },
-   "miss": 1,
+   "miss": 2,
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "q": "0c2ffad614ce9fe8",
    "s": {
@@ -1532,7 +1532,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-05 10:30",
+  "bucket": "2026-12-05 11:00",
   "last_ts": 1796429483,
   "seen": [
    "2129005680057336148",
