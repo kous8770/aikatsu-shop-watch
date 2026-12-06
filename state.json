@@ -219,8 +219,8 @@
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "3b3fc1ad6e3385a8": {
@@ -929,7 +929,7 @@
    "n": "PC4Qa5ht4dz8+xfl0qVRVMNlQmYaImUIbVQ3ldoxE0QOhQ5NA0bpC8eQrtznqX7/D1Uu/IskbqWH2xrrQPloFwiXS/MkVJG2WcR93gvl//I4zQaM9PbbfgDNBOEbiGbbyoCgt3yeIUDkW8J+tBvuPXj4wgjg71YIrsfHcPfH07m89Xo=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "オフライン",
     "2": "オフライン"
    }
   },
@@ -938,7 +938,7 @@
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "f35f1d40b00a3237": {
@@ -1010,7 +1010,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-06 23:10",
+ "all_checked_at": "2026-12-06 23:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1043,6 +1043,33 @@
    "1",
    "カード切れ停止中",
    "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-06 23:20",
+   "3b37135838a8795c",
+   "1",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-06 23:20",
+   "3b37135838a8795c",
+   "2",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-06 23:20",
+   "ead0688295b2933b",
+   "1",
+   "稼働中",
+   "カード切れ停止中",
    "",
    "状態が変わった"
   ]
@@ -1228,8 +1255,8 @@
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "44626375397636ac": {
@@ -1506,7 +1533,7 @@
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "q": "0c2ffad614ce9fe8",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "f7e4190e4845b1aa": {
