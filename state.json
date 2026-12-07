@@ -1009,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-08 00:40",
+ "all_checked_at": "2026-12-08 00:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1116,6 +1116,24 @@
    "稼働中",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-08 00:50",
+   "10d6205b1199c633",
+   "",
+   "2026-11-24 18:03:04",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-08 00:50",
+   "c106be75e52ed8e7",
+   "",
+   "2026-11-24 10:03:34",
+   "",
+   "",
+   "一覧から消えた"
   ]
  ],
  "queries": [
@@ -1158,11 +1176,12 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "listed": true,
+   "gone_at": "2026-12-08 00:50",
+   "listed": false,
    "m": {
     "1": "2026-11-24 18:03:04"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "q": "81fa11d56fb606ae",
    "s": {
@@ -1498,12 +1517,13 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
-   "listed": true,
+   "gone_at": "2026-12-08 00:50",
+   "listed": false,
    "m": {
     "1": "2026-11-24 10:03:34",
     "2": "2026-11-24 10:03:33"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
    "q": "1042bc2ba359b418",
    "s": {
