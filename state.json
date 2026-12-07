@@ -752,8 +752,7 @@
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "c18b1b51c9edabf6": {
@@ -1010,12 +1009,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-07 15:50",
+ "all_checked_at": "2026-12-07 16:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-07 15",
+ "hourly_last": "2026-12-07 16",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1400,10 +1399,12 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_m": {
+    "2": "2026-11-24 10:03:33"
+   },
    "listed": true,
    "m": {
-    "1": "2026-11-24 10:03:34",
-    "2": "2026-11-24 10:03:33"
+    "1": "2026-11-24 10:03:34"
    },
    "miss": 0,
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
@@ -1533,7 +1534,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-07 15:30",
+  "bucket": "2026-12-07 16:00",
   "last_ts": 1796604042,
   "seen": [
    "2129737831811822058",
