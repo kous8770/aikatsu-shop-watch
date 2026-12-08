@@ -815,7 +815,7 @@
    "n": "nAeR5kIrE65qe/V50C0I+zKaa+Zxg/xQPQFnHfbF7V3Mo4djMlgScG9mnaQtDWOVDQRi5RJBSbqNrIZ+4/FOtBG/yf/jzLn2lipG+baCNG4HXc0=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "d009c50cf3a0f33c": {
@@ -900,7 +900,7 @@
    "n": "ZKzfLv6sBpRzZ0wg7cdp/NEL4nbEvs2YafZNJD59+C7FANlmPuy+uyEeAJdih4lVmgtYnWONwYDudpnlPCG2DBj93Oeke+jZ+/OxJxZP+1KKq6NxVYtW8TiVJBZHNbB8",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "e79e7e799851de2e": {
@@ -908,7 +908,8 @@
    "n": "N7uuRBKnOT3XEbVNdjOhgnArVfAbapcj9vKfrPPFK73KRFGkzFoW9QQmhx25OaAuTuJFRJSY3327W/qVnMO7fxU=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "e858ec646f65d13c": {
@@ -1005,12 +1006,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-08 14:50",
+ "all_checked_at": "2026-12-08 15:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-08 14",
+ "hourly_last": "2026-12-08 15",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1522,7 +1523,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-08 14:30",
+  "bucket": "2026-12-08 15:00",
   "last_ts": 1796604042,
   "seen": [
    "2129737831811822058",
