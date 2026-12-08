@@ -191,7 +191,7 @@
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -210,7 +210,7 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "3b37135838a8795c": {
@@ -267,7 +267,7 @@
    "n": "A0N7CQ/WSbZ/aO6XMDUuMECk06NHz32AzB2V1UsEEVSCMnAu33MHf+pZgEtjiWpYIov7hKiLSG9s5wG4+pfZjCpKIh0LW7KVulMvvbIsfX2WWHGzvtg2uMDB0RE=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "4dbdb521e16d2dc4": {
@@ -370,7 +370,7 @@
    }
   },
   "69f29593f97832ad": {
-   "listed": true,
+   "listed": false,
    "n": "eoRf2GAwAAsjO9jekLYl18IZPhD17SBnYQyFu/8zJC47N5sT0/Q3CVADVE3dQO541LverNX1w3n3s16Uyqw9xOvfEe3uMf0vl3RvgAu3Ay9Mdku0u9w9OaJQ6NOSWChhqRySSdzkaJaTDCN35JMR+g==",
    "p": "岐阜県",
    "s": {
@@ -452,7 +452,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "稼働中"
+    "3": "カード切れ停止中"
    }
   },
   "820a08bea8821bc4": {
@@ -884,7 +884,7 @@
    "s": {
     "1": "オフライン",
     "2": "オフライン",
-    "3": "稼働中"
+    "3": "カード切れ停止中"
    }
   },
   "e196d1f51636f89c": {
@@ -951,7 +951,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "f7e4190e4845b1aa": {
@@ -1006,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-08 16:10",
+ "all_checked_at": "2026-12-08 16:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1166,6 +1166,9 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "kire_mark": [
+    "2"
+   ],
    "listed": true,
    "m": {
     "1": "2026-11-23 09:23:12",
@@ -1176,7 +1179,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "3b37135838a8795c": {
@@ -1274,6 +1277,9 @@
     "2": "１弾・１弾",
     "3": "１弾・１弾"
    },
+   "kire_mark": [
+    "3"
+   ],
    "listed": true,
    "m": {
     "1": "2026-11-25 12:43:04",
@@ -1286,7 +1292,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "稼働中"
+    "3": "カード切れ停止中"
    }
   },
   "91d338142183a9c1": {
