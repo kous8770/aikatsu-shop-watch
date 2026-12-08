@@ -17,7 +17,7 @@
    }
   },
   "0456cd972c4bb4d3": {
-   "listed": true,
+   "listed": false,
    "n": "3Bo+jUZxbkSJN3UoX7c/Ss03HRHLxBNvMgoqvoMoeZbvsslh+w+9ro8fipaXmyzImvkEf6qrfmgcCqOWXei4Ou0KGFhPa58czKaXa5XHlrEq4dR40MkuWPpFtCTWz9SpZPfIhWP2BIXq1UnBj26jiz0yk4SoFpWrOqIOeSZtGJ+/q7SGqrTvEehKTE1VTrTpihRimiqadRJ2lxZnsslJsicvqBJHSCE=",
    "p": "愛知県",
    "s": {
@@ -209,8 +209,8 @@
    "n": "e+bhqxFndk5uh0qPy++jy1QjXGYRswWEP4syWTl62zaeYDM8UUCCXE7Rp9LbYhAepNb71OS3pfe0duH4kM2R3xztWWWx08VSfC8NISL9GBWrG+F7OHsti18fMJ5oiBRUmQvR+nKHO3AAfSBaZ8mBQodZ5ujSCVTNSUYvQIM7qM0Bswk=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "3b37135838a8795c": {
@@ -1008,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-09 08:40",
+ "all_checked_at": "2026-12-09 08:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1177,8 +1177,8 @@
    "n": "e+bhqxFndk5uh0qPy++jy1QjXGYRswWEP4syWTl62zaeYDM8UUCCXE7Rp9LbYhAepNb71OS3pfe0duH4kM2R3xztWWWx08VSfC8NISL9GBWrG+F7OHsti18fMJ5oiBRUmQvR+nKHO3AAfSBaZ8mBQodZ5ujSCVTNSUYvQIM7qM0Bswk=",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "3b37135838a8795c": {
