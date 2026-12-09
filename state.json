@@ -219,7 +219,7 @@
    "p": "岐阜県",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "3b3fc1ad6e3385a8": {
@@ -340,7 +340,7 @@
    "n": "5F0zuNBMTeh4RQfl9NVynVS+mklZfFybqr9YpK/3XkOeO56OUy9w//iBQB8pYgnhKK+uK4l/m3hAgL9yNoqFVxvoPNoMSFeDF74yxYt0W+zX64tE+JEG1yTux0Jyyb38yiTLlff4FIp9AcYpp/6hc12G+6GhnIo=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -461,7 +461,7 @@
    "n": "UR1HfuXBY+vXfNrEuVKk6Ayq9bnmKuHm8uHuv4lO0qHmSOswRu6gAdULNJeylsDhcpqOqZsPRUMW4FVcVcicBtg+TrfmrQX+ADHWm5fZ2LXFEn1sDhT91YAYALAx2Ou0HKaqfFFRZZI=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "8211f8e43df0c9e7": {
@@ -543,8 +543,8 @@
    "n": "P+vHWcuCSpe8vCRzPw8oZVsc2I6F0mt8nrohLyhSkqPav1b2dT/ruuAOJgFnElxZUVszfEmEotPO83GumPmPjt4ZsLIJ6V4r5g0rd3sC944SBNUZ/m9ILNECGP/nOnvdFkLv0rqJxWDH1QWb7O/4dXggVxPo",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "カード切れ停止中"
    }
   },
   "94527e1bfbd0bd3c": {
@@ -681,8 +681,8 @@
    "n": "xv5qsKU6mYpc2n8rZjwlA1lM2BI8Y3oklj9dOGxA7zJN0d89Fb1u7zM56YbData5ol9sxm4ZSgZQEEZqcq6uw/cy0rD3jejFBV061QnwcDFWp0yfRzBmsNF3OcNCK8ONtNHoOnUcc3yPBXFa8D820eyaH/8=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "b261a85e237778a0": {
@@ -792,8 +792,8 @@
    "n": "RJ8Hd8bvQ5wspBlfO36ADdsN7LIrcE4OVCVAOD678qwM61JMQEEd7wufBs+RJPgNbCQ7Of2tNv1FyXBjHcOuGmehxe2VZEJz7p65QJrsDmMvrGLCM3fyK6I5htzXLCnm9xc6pDd8ttdsXR4rqN5b4bcKpJQjy0Rqj+Bd",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "ca1c9a724ef30db8": {
@@ -1008,12 +1008,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-09 09:50",
+ "all_checked_at": "2026-12-09 10:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-09 09",
+ "hourly_last": "2026-12-09 10",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1196,7 +1196,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "44626375397636ac": {
@@ -1538,7 +1538,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-09 09:30",
+  "bucket": "2026-12-09 10:00",
   "last_ts": 1796698014,
   "seen": [
    "2130131977403850901",
