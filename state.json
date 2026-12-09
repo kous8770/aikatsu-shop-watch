@@ -132,10 +132,10 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中",
-    "3": "稼働中",
-    "4": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン",
+    "3": "オフライン",
+    "4": "オフライン"
    }
   },
   "2c7aa8251e9ed67a": {
@@ -201,7 +201,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "オフライン"
    }
   },
   "3a7e2dcab9ee9fa8": {
@@ -542,7 +542,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "94527e1bfbd0bd3c": {
@@ -782,7 +782,7 @@
    "n": "zreK2n9pRzr/ibWVN9FjzriRGKPNldYWxEVtfi6utgs6R0IgCMtIifd7k7XH4J5WQkuLqilAX4SIs/rrIGXZdGtBIBE4vqlgiO385Nro49k=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "c87b516f0a194b0f": {
@@ -957,7 +957,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "f9dfeb04d5a68dac": {
@@ -1004,7 +1004,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-09 23:10",
+ "all_checked_at": "2026-12-09 23:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1028,6 +1028,51 @@
    "1",
    "カード切れ停止中",
    "稼働中",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-09 23:20",
+   "289657c496a09895",
+   "1",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-09 23:20",
+   "289657c496a09895",
+   "2",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-09 23:20",
+   "289657c496a09895",
+   "3",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-09 23:20",
+   "289657c496a09895",
+   "4",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-09 23:20",
+   "f7e4190e4845b1aa",
+   "1",
+   "稼働中",
+   "オフライン",
    "",
    "状態が変わった"
   ]
@@ -1155,10 +1200,10 @@
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中",
-    "3": "稼働中",
-    "4": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン",
+    "3": "オフライン",
+    "4": "オフライン"
    }
   },
   "30b03e5702eb6f69": {
@@ -1526,7 +1571,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "q": "cd660c6c67abe605",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "fbdc4d0809bba5d8": {
