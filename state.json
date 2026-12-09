@@ -46,7 +46,7 @@
    "n": "3ltflHzwmjMn4DfIvODnPY+MBTvHWqEIv3rD2qhROm2rhhCoVnW3wKwq+xBkRhV23oknY/K7uLBctuaZsYVUuaXmyqIbvA7EvPUAWRjM2ShVuokhOe7rcEmD0MkFGZcJQWXHeoarbVrS",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
+    "1": "カード切れ停止中",
     "2": "稼働中",
     "3": "稼働中"
    }
@@ -235,7 +235,7 @@
    "n": "LLHGTzKlZBxG68J923lkJiMDhFUei9zdzlembr37F+FBmbevStO4mXymbvxRUKtsAJjPSeBhoZJC0jlRDxU2",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "44626375397636ac": {
@@ -340,7 +340,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "62ed288e12decb29": {
@@ -689,7 +689,7 @@
    "n": "K2Od9IFC/cqIferfq8KHN5p2NeWrMBF9QlCDq6b8yWHCFvGF3HG67m7xvb2W/0V1I6cjoqkNOlnAoEBT8GdLLz7vWrnBy9+tbr6g/RACgQ08g4XLiB1roNn514CRNZPflQQTaP9LZibWC/Qsrkh5nnGi8cU1CTI=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "カード切れ停止中"
    }
   },
@@ -824,7 +824,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -908,8 +908,8 @@
    "n": "N7uuRBKnOT3XEbVNdjOhgnArVfAbapcj9vKfrPPFK73KRFGkzFoW9QQmhx25OaAuTuJFRJSY3327W/qVnMO7fxU=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "カード切れ停止中"
    }
   },
   "e858ec646f65d13c": {
@@ -967,7 +967,7 @@
    "n": "jj1Qd2Z//DYELN80EQ/hdOjrl3nzbnJrPZMlDq7cn1ndsMvnxOOcmt/xfMlpdXon+p25F39qjOn+OBB7lX4XdwQsQFSc6A==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "稼働中",
     "3": "稼働中",
     "4": "稼働中"
@@ -1006,12 +1006,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-09 18:50",
+ "all_checked_at": "2026-12-09 19:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-09 18",
+ "hourly_last": "2026-12-09 19",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1421,6 +1421,9 @@
    "c": {
     "1": "１弾・１弾"
    },
+   "kire_mark": [
+    "1"
+   ],
    "listed": true,
    "m": {
     "1": "2026-11-23 10:03:25"
@@ -1429,7 +1432,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "q": "98504cca81d75840",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -1542,9 +1545,10 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-09 18:30",
-  "last_ts": 1796778316,
+  "bucket": "2026-12-09 19:00",
+  "last_ts": 1796810213,
   "seen": [
+   "2130602575884058630",
    "2130468792249757970",
    "2130131977403850901",
    "2129737831811822058",
@@ -1583,7 +1587,6 @@
    "2123803708597338512",
    "2123803697801269391",
    "2123298395624558700",
-   "2123227579058635249",
    "2129785494250942807",
    "2129727591934222643",
    "2129521602807447915",
@@ -1625,6 +1628,7 @@
    "2121088968339169697",
    "2121060061049164205",
    "2120704764686340275",
+   "2123227579058635249",
    "2129040722284392872",
    "2122830205656109139",
    "2122586959369703908",
