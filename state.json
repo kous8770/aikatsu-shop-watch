@@ -17,7 +17,7 @@
    }
   },
   "0456cd972c4bb4d3": {
-   "listed": false,
+   "listed": true,
    "n": "3Bo+jUZxbkSJN3UoX7c/Ss03HRHLxBNvMgoqvoMoeZbvsslh+w+9ro8fipaXmyzImvkEf6qrfmgcCqOWXei4Ou0KGFhPa58czKaXa5XHlrEq4dR40MkuWPpFtCTWz9SpZPfIhWP2BIXq1UnBj26jiz0yk4SoFpWrOqIOeSZtGJ+/q7SGqrTvEehKTE1VTrTpihRimiqadRJ2lxZnsslJsicvqBJHSCE=",
    "p": "愛知県",
    "s": {
@@ -279,7 +279,7 @@
    }
   },
   "4ffc50fe26beefa2": {
-   "listed": false,
+   "listed": true,
    "n": "uT8iQWkq+pvwdbj+1qo/mllwsbZpBGgHZ/wuDsslsPKlcmRBR7R9RGcth/uMAbrFPVXhSM5j73QfK7RIsftZyvbvjHsRIYuDzHe6dXaN9SagWYfufu1o",
    "p": "岐阜県",
    "s": {
@@ -287,11 +287,12 @@
    }
   },
   "51f0dc4bad07f7a2": {
-   "listed": false,
+   "listed": true,
    "n": "6h7Oc7DCarp49lAaNKscwelesrfxjNkE7622kNFgaUhLOf7LQKOGeLLdKWRFJ5QB+kJVEpA7ISW4DV9mfCnmGqU=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "52c4813520946b1a": {
@@ -424,11 +425,12 @@
    "n": "WuDFjC4AQ4OmQNZEZM9Iu0MjP6kTK94KMXwQSGvUm/CTeUs3mL1zA06Mm4DHix7SxN9eF+62XSw6Iy7oVMmMyls5RlrPrDasFUR958vs7nGGzV2SoQ==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "7dd6591d169d668d": {
-   "listed": false,
+   "listed": true,
    "n": "e946bMJN2Op6S8a3nuAnsQ6izLJfAXy7nqpSRA2jf6zDVLp7QuW5z1AYs4NhiSZNTRGIFZ15Pv4mJMMNy0KDE4xJ4lsncCZbdEM+jaIOWy1OE1qCQ2sGC/GuT/DDHwBkM8WhaBWuYdJ7tR8piGHUzGcOds3Vl43UX3KTerLuJmNVzKVzYd0=",
    "p": "愛知県",
    "s": {
@@ -471,7 +473,7 @@
    }
   },
   "831c7b8a04da4832": {
-   "listed": false,
+   "listed": true,
    "n": "+/ATaTihrf0/D/kMdCoZzcL82zgxA+nlxTCkM4XtRxQZ6BUlTH2CrH6x5fJgScoxQI+nH5eK1jvMRSGiPPCkz/UPbnm1U/NtSjylqNwvZCZryc8mTAum7CPSY6bLWQHhT3U/TZVO9g==",
    "p": "愛知県",
    "s": {
@@ -504,7 +506,7 @@
    }
   },
   "8ee10ad1be8b2aad": {
-   "listed": false,
+   "listed": true,
    "n": "wHOh/APZ8VwX6W6n+eRDnjipFkkgadWme7ybuMwjwMrqmnSlllefc6Mri+5ZqB6FAWAzb13HOzQ=",
    "p": "愛知県",
    "s": {
@@ -599,7 +601,7 @@
    }
   },
   "a036d3550f03d502": {
-   "listed": false,
+   "listed": true,
    "n": "oh0e6EGhutJJqpoLYNJGb0SOdAAUHAA4f2htDXz2h2zTZ9cnq2sASo4WWTaqRlh2IOR8IC0zaHmiTu6hEkifdcFvhR5VIroKJHR1DATPolNJ7BDauQD19xhWWvrBPNhAj0IH0fEHZtJxTs42nnjkrKg4Zo0tGForvagTsvWMQvul/BMq8eI=",
    "p": "愛知県",
    "s": {
@@ -615,7 +617,7 @@
    }
   },
   "a994321b68a98b49": {
-   "listed": false,
+   "listed": true,
    "n": "OX94YxY+x7oWx1DhDN9SHHZG8yxCjQluWKBrwhI7rMyAv2mEkvTJzcqG8Oov",
    "p": "愛知県",
    "s": {
@@ -710,7 +712,7 @@
    }
   },
   "b53f078a70859a18": {
-   "listed": false,
+   "listed": true,
    "n": "KrZpO8nMQRiMgwnCYUor6FzDdo9XOpL1bhjlPE3k4qHJfAYqMy/wV8yrPBMu+IoK4Qbb21XJgITmMUhWhAOzlAfT0YxWgy/z0D9sC311tD4WQP3kuTYL0as=",
    "p": "岐阜県",
    "s": {
@@ -849,7 +851,8 @@
    "n": "G6iIYPrK1wikMhWreguImaCF/yFygmmd1sENi+KvoEjJ5a0x4w+GsOAfgFduW+p9loBjTRFarbrPRzNjNOHVwMyM819jJO/otczmMeWLTr8GjtozM82RLWM6LgdAJTeyQQNlfCXVro1Yvdm1c08weBBrEWDMnBsO1Q3w5vD8ZEDdKNMVPyU9KMiRx4ZEhQx2Main64zOARtNNrBTMA8ULTPSCJ7qt62GU3fXm2kQ6ZLTjw==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "d8005cea4344d2a9": {
@@ -920,11 +923,12 @@
    }
   },
   "e9481aff494e620c": {
-   "listed": false,
+   "listed": true,
    "n": "PC4Qa5ht4dz8+xfl0qVRVMNlQmYaImUIbVQ3ldoxE0QOhQ5NA0bpC8eQrtznqX7/D1Uu/IskbqWH2xrrQPloFwiXS/MkVJG2WcR93gvl//I4zQaM9PbbfgDNBOEbiGbbyoCgt3yeIUDkW8J+tBvuPXj4wgjg71YIrsfHcPfH07m89Xo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "ead0688295b2933b": {
@@ -936,7 +940,7 @@
    }
   },
   "f35f1d40b00a3237": {
-   "listed": false,
+   "listed": true,
    "n": "HeK78Fl7QfJ4rgGzsXMl2ew9YjE1zDcO1VebifX9aIMer2JGlyZ5uEvrgAy0V8cPTNy+TOqXrqxrGf3LvikAI45Lr1jAdLJyr0rfugb8CtlqshAklK6krq6VgeIBRt0yK7YTWfLQSQ0X+lNx+nz4H9SwUUyO1g==",
    "p": "愛知県",
    "s": {
@@ -1004,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-10 00:10",
+ "all_checked_at": "2026-12-10 00:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1093,6 +1097,15 @@
    "オフライン",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-10 00:20",
+   "51f0dc4bad07f7a2",
+   "",
+   "2026-11-22 09:43:26",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
   ]
  ],
  "queries": [
@@ -1305,20 +1318,21 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
-   "gone_at": "2026-12-09 11:46",
-   "gone_m": {
+   "listed": true,
+   "m": {
+    "1": "2026-11-22 09:43:25",
     "2": "2026-11-22 09:43:26"
    },
-   "listed": false,
-   "m": {
-    "1": "2026-11-22 09:43:25"
-   },
-   "miss": 3,
+   "miss": 0,
    "n": "6h7Oc7DCarp49lAaNKscwelesrfxjNkE7622kNFgaUhLOf7LQKOGeLLdKWRFJ5QB+kJVEpA7ISW4DV9mfCnmGqU=",
    "q": "085cc47680a3b8d8",
    "s": {
     "1": "オフライン",
     "2": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-22 09:43:26",
+    "since": "2026-12-10 00:20"
    }
   },
   "723810e7a810ca71": {
