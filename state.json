@@ -68,11 +68,12 @@
    }
   },
   "1c326c9c67967ea7": {
-   "listed": false,
+   "listed": true,
    "n": "TAqBhw1k8qO7CKX+PTHdKuUkruadAGTXqan5eQVqV3lyZBXxxfKT2/STDS8ZYbCcVX/7nfi2kfCgq1tA3H2kXAuw5BQiU119wWJg9wH3q4AhWLbUMChLkIwMkIuxUGe1IbjjtE61m2jI8xHgho7E3ADq",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "1c5acdd156e549ff": {
@@ -101,11 +102,12 @@
    }
   },
   "2150fe2da1c9e482": {
-   "listed": false,
+   "listed": true,
    "n": "PdnhosACn4o1BZB1OuP6J+2R1X7PeX8ktgI+8yCNAhjizmKFtrI9iH0Yo3/mFDJK0JKtPdc6Vol9nrvx01cEGrsONNejacNo9AeAAczSKQ6R1/ZcCMA=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "2558582976fa2bfe": {
@@ -293,7 +295,7 @@
    }
   },
   "52c4813520946b1a": {
-   "listed": false,
+   "listed": true,
    "n": "zTFCLJTS6Ne5BSx3ayFjEpd7Lhf0tyw6wEEcPrKhlmmCxovU9L/egqVcgUvxq3+5UjGQO/rBNaNs6qZTOA+YrRtA",
    "p": "岐阜県",
    "s": {
@@ -418,7 +420,7 @@
    }
   },
   "77f86d60ecd9e57a": {
-   "listed": false,
+   "listed": true,
    "n": "WuDFjC4AQ4OmQNZEZM9Iu0MjP6kTK94KMXwQSGvUm/CTeUs3mL1zA06Mm4DHix7SxN9eF+62XSw6Iy7oVMmMyls5RlrPrDasFUR958vs7nGGzV2SoQ==",
    "p": "愛知県",
    "s": {
@@ -833,15 +835,16 @@
    }
   },
   "d62cc24f379cf3d7": {
-   "listed": false,
+   "listed": true,
    "n": "bDmNfZiSOfotAenbQ6XDiLf15ZkgHk0LCPYokq74fqI0eU91xTWnurzS7zOESeXE4z3vlspV8b8J3/bT0P7NkKj6/t/waC1xNeLSFdMw4upGOPxoN/3Na42hWEqVENdJAEpSf4z1++Bw4eOTGRu8AvAHpxOrNPYyPwSSee7HZrp+bA+Bi1rl/a4+RWgpbOQCPwA8bu2AMea+yckhkVpBa43P3KQ=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "d7a686ed5fe8396f": {
-   "listed": false,
+   "listed": true,
    "n": "G6iIYPrK1wikMhWreguImaCF/yFygmmd1sENi+KvoEjJ5a0x4w+GsOAfgFduW+p9loBjTRFarbrPRzNjNOHVwMyM819jJO/otczmMeWLTr8GjtozM82RLWM6LgdAJTeyQQNlfCXVro1Yvdm1c08weBBrEWDMnBsO1Q3w5vD8ZEDdKNMVPyU9KMiRx4ZEhQx2Main64zOARtNNrBTMA8ULTPSCJ7qt62GU3fXm2kQ6ZLTjw==",
    "p": "愛知県",
    "s": {
@@ -985,7 +988,7 @@
    }
   },
   "fd78124ef5c6d41b": {
-   "listed": false,
+   "listed": true,
    "n": "ZpAMsLtrTuFI00bn5e8/bAQxkUXvhQ6JVoXsYmNLhMlAI39s/BluEbnMdei9H6gb36lVHPuzLJfG8od4nyuIccKi/ttH+JqK6Ys=",
    "p": "岐阜県",
    "s": {
@@ -1001,7 +1004,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-11 00:10",
+ "all_checked_at": "2026-12-11 00:14",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
