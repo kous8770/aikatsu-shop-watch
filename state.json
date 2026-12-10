@@ -305,7 +305,7 @@
    "n": "EiTfnK2ZKi6q65BOPcNSdavrzjjOIOkbtsGn9xb5QT89j4KknEO/4UYRe/t2ew==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "591e39e6fa0a360b": {
@@ -547,7 +547,7 @@
    "n": "k02CLa5FaKHsypnEr9J+1keJEcYn82KTgkSwEAmJjRQWusdUO7+kgYR3lJdbA/04IOybmrjQTvBtdOZWArmDuV7i85AdbK6t1xM0Ppp3oVaSDg==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "95955fa96bcb1849": {
@@ -1001,7 +1001,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-10 21:50",
+ "all_checked_at": "2026-12-10 22:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
