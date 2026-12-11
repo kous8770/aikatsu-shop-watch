@@ -183,7 +183,7 @@
    "n": "U04wIW7TpeqLQ/s8hXp1GT9t6cGsujfNsU/MRRxOdXbhN+97jwIRqs3AcN6MxU/H9E7vAGlnL/25GN8yqlT1Dpz+e5leyTHPHQ==",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "36d9c6fa4fc89669": {
@@ -1001,7 +1001,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-11 22:50",
+ "all_checked_at": "2026-12-11 23:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
