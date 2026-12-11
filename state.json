@@ -723,7 +723,7 @@
    "n": "k454gbYUbOqYTIzh+i2/a6dCo9R4kqLgPcmNpI8Gt27GkvYcxL3gp06LxMC0qgG7PmeoExDGXneCo83kIuccTSXvsAk3QQ1BUv8FqlaZxPKavOL5wlWpzzX4kpBDvy9aLe3uV3RJA+M6rcMKlD1+ii6TQmDPH8cp8/wL",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "ba38aabac68aad91": {
@@ -770,7 +770,7 @@
    }
   },
   "c436e7cc2f39e8ee": {
-   "listed": true,
+   "listed": false,
    "n": "92drbrBXRvFalselR7BNwwWqVFVgGRvxyOAeda9QUR2CDOLHQ2iYViOiMOyb+RTv6ywCbbU5Qsks5YusiOHLswAJbh3aENtRnA==",
    "p": "愛知県",
    "s": {
@@ -955,7 +955,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "f9dfeb04d5a68dac": {
@@ -1002,12 +1002,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-11 14:50",
+ "all_checked_at": "2026-12-11 15:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-11 14",
+ "hourly_last": "2026-12-11 15",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1518,7 +1518,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "q": "cd660c6c67abe605",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "fbdc4d0809bba5d8": {
@@ -1563,8 +1563,8 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-11 14:30",
-  "last_ts": 1796864673,
+  "bucket": "2026-12-11 15:00",
+  "last_ts": 1796909752,
   "seen": [
    "2130830999550591426",
    "2130602575884058630",
@@ -1606,6 +1606,7 @@
    "2123953493140722015",
    "2123803708597338512",
    "2123803697801269391",
+   "2131020072483496231",
    "2130496709939892340",
    "2129785494250942807",
    "2129727591934222643",
@@ -1644,9 +1645,9 @@
    "2122195121198469179",
    "2121804989417025637",
    "2121567437925781980",
-   "2121436909369229428",
    "2121060061049164205",
    "2120704764686340275",
+   "2121436909369229428",
    "2121088968339169697",
    "2123298395624558700",
    "2123227579058635249",
