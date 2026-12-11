@@ -124,7 +124,7 @@
    "n": "/YH0SZNcH2XPxMjwNG7q7R0AlJCxWhPsRjyERzo41HIgk5DZC/ilylgHliwfcA7hi17iFh2FIEpwk5LeIu3Vj8RGsec8dUMLpEADayQakKO+jhqDi1xsyVNjLOYfY6vkdyVDvg==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "289657c496a09895": {
@@ -783,7 +783,7 @@
    "n": "zreK2n9pRzr/ibWVN9FjzriRGKPNldYWxEVtfi6utgs6R0IgCMtIifd7k7XH4J5WQkuLqilAX4SIs/rrIGXZdGtBIBE4vqlgiO385Nro49k=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "c87b516f0a194b0f": {
@@ -1006,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-11 10:20",
+ "all_checked_at": "2026-12-11 10:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1555,9 +1555,10 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-11 10:00",
-  "last_ts": 1796810213,
+  "bucket": "2026-12-11 10:30",
+  "last_ts": 1796864673,
   "seen": [
+   "2130830999550591426",
    "2130602575884058630",
    "2130468792249757970",
    "2130196973642977567",
