@@ -736,7 +736,7 @@
    }
   },
   "bfe940eefd5f850a": {
-   "listed": true,
+   "listed": false,
    "n": "fu+bWm3soCRozl7YW3mG0FhNeN5DNU66or1A9Rwak52a+NnZBNk+8T1xkKCiCGDxi9x9QnW0ru6DVs3OXmz27U/JHTGUxjRXLT7XDy9/ZaxQ5hpyrqsVW63DByaOBzYXH0+CxT7oPmHlR2pdA3otBtdYy47gOI1zeOtzApARlNtMq1oUVjFZbqZlruEoey1NowaeZMUJe5lQ",
    "p": "愛知県",
    "s": {
@@ -790,7 +790,7 @@
    "n": "RJ8Hd8bvQ5wspBlfO36ADdsN7LIrcE4OVCVAOD678qwM61JMQEEd7wufBs+RJPgNbCQ7Of2tNv1FyXBjHcOuGmehxe2VZEJz7p65QJrsDmMvrGLCM3fyK6I5htzXLCnm9xc6pDd8ttdsXR4rqN5b4bcKpJQjy0Rqj+Bd",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-11 14:20",
+ "all_checked_at": "2026-12-11 14:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1560,7 +1560,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-11 14:00",
+  "bucket": "2026-12-11 14:30",
   "last_ts": 1796864673,
   "seen": [
    "2130830999550591426",
