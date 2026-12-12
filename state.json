@@ -89,7 +89,7 @@
    "n": "TNuzpzEx+Xy/GJDjnu1jd/fKu3gXtP/H0z4ut5+/ABHcqwGsavVGuDXTtwqhoRMJP+yHyALCPIspZ5ZYVjH1NpvsCYbXezwmbSKlh5l534vwmepAJFqT8VILRyRncif4UOBnmyiWXzFbfCCO2sW/eg==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "オフライン",
     "2": "オフライン"
    }
   },
@@ -447,7 +447,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "オフライン",
+    "2": "稼働中",
     "3": "オフライン"
    }
   },
@@ -521,8 +521,8 @@
    "n": "CFS+or8a9bD1XUuuE4hsNh767h9usQq+2uREzWI2FQSO7F4vfFzNmHiWXJkP5vrK/1KpQuHwBGLIDGkpcc1oJkMoUGoL+vnBsIPo5FCNXILEYiJK9dP0KhHoLjhOcukb6akRq8tR",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "9230a9ef225928a4": {
@@ -554,7 +554,7 @@
    "n": "/KHSdptyWE5UdFLtnnsP5xr497K1onIa8yxOHb8/Qt3ml2bQi8B2B/qQxdIMe1u0oaVeZ/0Cvs3oRk+1CWabhBdMvNNnO61jTFGFBPsg6UxvlGXuyVC63EquPvs=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "9716abd3748b0a23": {
@@ -845,7 +845,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "稼働中"
+    "2": "オフライン"
    }
   },
   "d8005cea4344d2a9": {
@@ -1000,7 +1000,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-12 22:40",
+ "all_checked_at": "2026-12-12 22:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1024,6 +1024,15 @@
    "3",
    "稼働中",
    "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-12 22:50",
+   "8151ddfbc058bf90",
+   "2",
+   "オフライン",
+   "稼働中",
    "",
    "状態が変わった"
   ]
@@ -1342,7 +1351,7 @@
    "q": "3b2f29ed21a45173",
    "s": {
     "1": "稼働中",
-    "2": "オフライン",
+    "2": "稼働中",
     "3": "オフライン"
    }
   },
