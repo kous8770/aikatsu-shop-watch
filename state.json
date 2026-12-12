@@ -186,7 +186,7 @@
    }
   },
   "36d9c6fa4fc89669": {
-   "listed": true,
+   "listed": false,
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
@@ -574,7 +574,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "カード切れ停止中"
+    "3": "稼働中"
    }
   },
   "9bd719a80c2d8165": {
@@ -1003,12 +1003,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-12 11:50",
+ "all_checked_at": "2026-12-12 12:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-12 11",
+ "hourly_last": "2026-12-12 12",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1565,7 +1565,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-12 11:30",
+  "bucket": "2026-12-12 12:00",
   "last_ts": 1797032563,
   "seen": [
    "2131535181395955994",
