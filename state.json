@@ -133,7 +133,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "カード切れ停止中",
+    "3": "稼働中",
     "4": "稼働中"
    }
   },
@@ -207,8 +207,7 @@
    "n": "e+bhqxFndk5uh0qPy++jy1QjXGYRswWEP4syWTl62zaeYDM8UUCCXE7Rp9LbYhAepNb71OS3pfe0duH4kM2R3xztWWWx08VSfC8NISL9GBWrG+F7OHsti18fMJ5oiBRUmQvR+nKHO3AAfSBaZ8mBQodZ5ujSCVTNSUYvQIM7qM0Bswk=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "3b37135838a8795c": {
@@ -1004,7 +1003,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-12 11:10",
+ "all_checked_at": "2026-12-12 11:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1132,9 +1131,6 @@
     "3": "１弾・１弾",
     "4": "１弾・１弾"
    },
-   "kire_mark": [
-    "3"
-   ],
    "listed": true,
    "m": {
     "1": "2026-11-25 09:23:04",
@@ -1148,7 +1144,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "カード切れ停止中",
+    "3": "稼働中",
     "4": "稼働中"
    }
   },
@@ -1175,14 +1171,16 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_m": {
+    "2": ""
+   },
    "kire_mark": [
     "1",
     "2"
    ],
    "listed": true,
    "m": {
-    "1": "2026-11-23 09:23:12",
-    "2": ""
+    "1": "2026-11-23 09:23:12"
    },
    "miss": 0,
    "n": "e+bhqxFndk5uh0qPy++jy1QjXGYRswWEP4syWTl62zaeYDM8UUCCXE7Rp9LbYhAepNb71OS3pfe0duH4kM2R3xztWWWx08VSfC8NISL9GBWrG+F7OHsti18fMJ5oiBRUmQvR+nKHO3AAfSBaZ8mBQodZ5ujSCVTNSUYvQIM7qM0Bswk=",
