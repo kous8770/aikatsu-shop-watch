@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-13 00:40",
+ "all_checked_at": "2026-12-13 00:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1118,6 +1118,42 @@
    "",
    "",
    "一覧に戻った（稼働中なし）"
+  ],
+  [
+   "2026-12-13 00:50",
+   "3a7e2dcab9ee9fa8",
+   "",
+   "2026-11-23 09:23:12",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-13 00:50",
+   "30b03e5702eb6f69",
+   "",
+   "2026-11-22 10:03:20",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-13 00:50",
+   "74d07ff1fdee68c8",
+   "",
+   "2026-11-24 18:43:03",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-13 00:50",
+   "1c5acdd156e549ff",
+   "",
+   "2026-11-25 09:43:35",
+   "",
+   "",
+   "一覧から消えた"
   ]
  ],
  "queries": [
@@ -1201,14 +1237,15 @@
    "c": {
     "1": "１弾・１弾"
    },
+   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-25 09:43:35"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "q": "573e4cc571566eae",
    "s": {
@@ -1267,14 +1304,15 @@
    "c": {
     "1": "１弾・１弾"
    },
+   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-22 10:03:20"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "RtSMK7Mz5/McamD5RxyXaiOY/JdbR7auXudg8Wyq/b95EkLxkPsM0qV/j+KDXtq7uK+qKgjOmwS4R73jnzz4Ju5ONJZGryDrOLhVrk5UeQsqn3AwEbZwp20=",
    "q": "77599115702c3ced",
    "s": {
@@ -1290,16 +1328,17 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1",
     "2"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-23 09:23:12",
     "2": ""
    },
-   "miss": 2,
+   "miss": 3,
    "n": "e+bhqxFndk5uh0qPy++jy1QjXGYRswWEP4syWTl62zaeYDM8UUCCXE7Rp9LbYhAepNb71OS3pfe0duH4kM2R3xztWWWx08VSfC8NISL9GBWrG+F7OHsti18fMJ5oiBRUmQvR+nKHO3AAfSBaZ8mBQodZ5ujSCVTNSUYvQIM7qM0Bswk=",
    "q": "277bd131f15abc71",
    "s": {
@@ -1404,15 +1443,16 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1",
     "2"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-24 18:43:03"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "d44mcBvYngZlm2TwONKgc2NZBQK+dg100XWiJXATztvzwmhT21WIT4jD9bK7ssINCXmgwuHJexPivv4LUYg8yjo3c0wgMwA1usfoPKOBLh+C913WIZNVC3Nw4+BFsOJ0TilGNxINQqL4mQfqSqPOoQWJVQYlUyd8WoQ=",
    "q": "9e6d0450cf492a7e",
    "s": {
