@@ -413,7 +413,7 @@
    "n": "yhJvBYwblVb3IPg9MOo6hrKq2q9EYcOs0N9+ArTeFF6EUyx8sMRQJMBxOxKkvb9shB7aXi/Cot/xdrzti9SyeXjPPnzM6yx21kY=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "77f86d60ecd9e57a": {
@@ -844,7 +844,7 @@
    "n": "G6iIYPrK1wikMhWreguImaCF/yFygmmd1sENi+KvoEjJ5a0x4w+GsOAfgFduW+p9loBjTRFarbrPRzNjNOHVwMyM819jJO/otczmMeWLTr8GjtozM82RLWM6LgdAJTeyQQNlfCXVro1Yvdm1c08weBBrEWDMnBsO1Q3w5vD8ZEDdKNMVPyU9KMiRx4ZEhQx2Main64zOARtNNrBTMA8ULTPSCJ7qt62GU3fXm2kQ6ZLTjw==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -1000,7 +1000,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-12 22:20",
+ "all_checked_at": "2026-12-12 22:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
