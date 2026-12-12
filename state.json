@@ -264,7 +264,7 @@
    "n": "A0N7CQ/WSbZ/aO6XMDUuMECk06NHz32AzB2V1UsEEVSCMnAu33MHf+pZgEtjiWpYIov7hKiLSG9s5wG4+pfZjCpKIh0LW7KVulMvvbIsfX2WWHGzvtg2uMDB0RE=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "4dbdb521e16d2dc4": {
@@ -1001,12 +1001,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-12 18:55",
+ "all_checked_at": "2026-12-12 19:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-12 18",
+ "hourly_last": "2026-12-12 19",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1575,7 +1575,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-12 18:30",
+  "bucket": "2026-12-12 19:00",
   "last_ts": 1797061717,
   "seen": [
    "2131657462256423183",
