@@ -723,7 +723,7 @@
    }
   },
   "ba38aabac68aad91": {
-   "listed": true,
+   "listed": false,
    "n": "Um24b9jr32VMLyyKHl7PENQxwuZEqOsjtSAI/uHZGl7YKeBlLNflhKRtMZ6GqO2ufxEx15JbLAfvNHSwbbLJtvDnUyk+Oy553EJvJQH746eLgCJgNS3rCVBKbIyAbJhwQ00=",
    "p": "愛知県",
    "s": {
@@ -1000,7 +1000,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-14 08:40",
+ "all_checked_at": "2026-12-14 08:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
