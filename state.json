@@ -338,8 +338,7 @@
    "n": "5F0zuNBMTeh4RQfl9NVynVS+mklZfFybqr9YpK/3XkOeO56OUy9w//iBQB8pYgnhKK+uK4l/m3hAgL9yNoqFVxvoPNoMSFeDF74yxYt0W+zX64tE+JEG1yTux0Jyyb38yiTLlff4FIp9AcYpp/6hc12G+6GhnIo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "62ed288e12decb29": {
@@ -555,7 +554,7 @@
    "n": "/KHSdptyWE5UdFLtnnsP5xr497K1onIa8yxOHb8/Qt3ml2bQi8B2B/qQxdIMe1u0oaVeZ/0Cvs3oRk+1CWabhBdMvNNnO61jTFGFBPsg6UxvlGXuyVC63EquPvs=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "9716abd3748b0a23": {
@@ -822,7 +821,7 @@
    }
   },
   "d3ce31f58e2c9144": {
-   "listed": true,
+   "listed": false,
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "p": "愛知県",
    "s": {
@@ -999,7 +998,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-13 13:40",
+ "all_checked_at": "2026-12-13 13:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1484,7 +1483,7 @@
    "m": {
     "1": "2026-11-25 08:43:05"
    },
-   "miss": 0,
+   "miss": 1,
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "q": "3b2f29ed21a45173",
    "s": {
