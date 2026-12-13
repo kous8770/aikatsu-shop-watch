@@ -1000,7 +1000,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-14 00:40",
+ "all_checked_at": "2026-12-14 00:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1062,6 +1062,33 @@
    "",
    "",
    "一覧に戻った（稼働中なし）"
+  ],
+  [
+   "2026-12-14 00:50",
+   "9230a9ef225928a4",
+   "",
+   "2026-11-24 04:23:03",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-14 00:50",
+   "d3ce31f58e2c9144",
+   "",
+   "2026-11-25 08:43:10",
+   "",
+   "",
+   "一覧から消えた"
+  ],
+  [
+   "2026-12-14 00:50",
+   "ead0688295b2933b",
+   "",
+   "2026-11-25 11:43:04",
+   "",
+   "",
+   "一覧から消えた"
   ]
  ],
  "queries": [
@@ -1420,14 +1447,15 @@
    "c": {
     "1": "１弾・１弾"
    },
+   "gone_at": "2026-12-14 00:50",
    "kire_mark": [
     "1"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-24 04:23:03"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "XuCN5yEkwx1VrbrrFlNjm8noBt7I6exIsZuWUBCm96o6o6uZGnOSh+HZ09+WgffLW3bs8sjahDtSnC1JQG0OsavkKW3p3wWOaGnXPh8VebaZoWc=",
    "q": "085cc47680a3b8d8",
    "s": {
@@ -1533,16 +1561,17 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_at": "2026-12-14 00:50",
    "kire_mark": [
     "1",
     "2"
    ],
-   "listed": true,
+   "listed": false,
    "m": {
     "1": "2026-11-25 08:43:05",
     "2": "2026-11-25 08:43:10"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "q": "3b2f29ed21a45173",
    "s": {
@@ -1580,11 +1609,12 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "listed": true,
+   "gone_at": "2026-12-14 00:50",
+   "listed": false,
    "m": {
     "1": "2026-11-25 11:43:04"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "q": "0c2ffad614ce9fe8",
    "s": {
