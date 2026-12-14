@@ -154,11 +154,11 @@
    }
   },
   "30b03e5702eb6f69": {
-   "listed": false,
+   "listed": true,
    "n": "RtSMK7Mz5/McamD5RxyXaiOY/JdbR7auXudg8Wyq/b95EkLxkPsM0qV/j+KDXtq7uK+qKgjOmwS4R73jnzz4Ju5ONJZGryDrOLhVrk5UeQsqn3AwEbZwp20=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "31b9dffe2107f37f": {
@@ -1000,7 +1000,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-14 15:10",
+ "all_checked_at": "2026-12-14 15:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1158,23 +1158,22 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-22 10:03:20"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "RtSMK7Mz5/McamD5RxyXaiOY/JdbR7auXudg8Wyq/b95EkLxkPsM0qV/j+KDXtq7uK+qKgjOmwS4R73jnzz4Ju5ONJZGryDrOLhVrk5UeQsqn3AwEbZwp20=",
    "q": "77599115702c3ced",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    },
    "wait_run": {
     "before": "2026-11-22 10:03:20",
-    "since": "2026-12-13 00:19"
+    "since": "2026-12-14 15:20"
    }
   },
   "3a7e2dcab9ee9fa8": {
