@@ -52,7 +52,7 @@
    }
   },
   "10d6205b1199c633": {
-   "listed": false,
+   "listed": true,
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "p": "愛知県",
    "s": {
@@ -230,7 +230,7 @@
    }
   },
   "444a5628f378b8bd": {
-   "listed": false,
+   "listed": true,
    "n": "LLHGTzKlZBxG68J923lkJiMDhFUei9zdzlembr37F+FBmbevStO4mXymbvxRUKtsAJjPSeBhoZJC0jlRDxU2",
    "p": "愛知県",
    "s": {
@@ -303,7 +303,7 @@
    }
   },
   "54cee7cf0f87125d": {
-   "listed": false,
+   "listed": true,
    "n": "EiTfnK2ZKi6q65BOPcNSdavrzjjOIOkbtsGn9xb5QT89j4KknEO/4UYRe/t2ew==",
    "p": "愛知県",
    "s": {
@@ -327,7 +327,7 @@
    }
   },
   "5f7f4c3c3fde962a": {
-   "listed": false,
+   "listed": true,
    "n": "9xI+/QrSOGsx0T9MkvH39NLLc7EG9LUqDbEIWg2YV35qXVXolqtHIEZNeYiw3l05skvEGPMRuAd4mZZG1xQBmZy2Q4B4ooUB42UagfAGe4hVtqsRd321DUGJIYTCLHM/cIPN00Y5EZli4A1l06D4iKzNzVpf",
    "p": "愛知県",
    "s": {
@@ -463,7 +463,7 @@
    }
   },
   "8211f8e43df0c9e7": {
-   "listed": false,
+   "listed": true,
    "n": "1ISBAPLxBJrpZy0H+QPG7DbrTYgAdlJdzY+Rv1+duROMVBMA3M7eoUwQo3+r5nAKAHx+KuHxKeLaR9nJUfnDSrRlByUd+tMMaNQR0DKETUNscPAYMS4w8BVvis4PDDJJSSommoW5+So=",
    "p": "愛知県",
    "s": {
@@ -614,7 +614,7 @@
    }
   },
   "a994321b68a98b49": {
-   "listed": false,
+   "listed": true,
    "n": "OX94YxY+x7oWx1DhDN9SHHZG8yxCjQluWKBrwhI7rMyAv2mEkvTJzcqG8Oov",
    "p": "愛知県",
    "s": {
@@ -683,7 +683,7 @@
    }
   },
   "b261a85e237778a0": {
-   "listed": false,
+   "listed": true,
    "n": "K2Od9IFC/cqIferfq8KHN5p2NeWrMBF9QlCDq6b8yWHCFvGF3HG67m7xvb2W/0V1I6cjoqkNOlnAoEBT8GdLLz7vWrnBy9+tbr6g/RACgQ08g4XLiB1roNn514CRNZPflQQTaP9LZibWC/Qsrkh5nnGi8cU1CTI=",
    "p": "愛知県",
    "s": {
@@ -716,7 +716,7 @@
    }
   },
   "b7e4b74336213a3c": {
-   "listed": false,
+   "listed": true,
    "n": "k454gbYUbOqYTIzh+i2/a6dCo9R4kqLgPcmNpI8Gt27GkvYcxL3gp06LxMC0qgG7PmeoExDGXneCo83kIuccTSXvsAk3QQ1BUv8FqlaZxPKavOL5wlWpzzX4kpBDvy9aLe3uV3RJA+M6rcMKlD1+ii6TQmDPH8cp8/wL",
    "p": "愛知県",
    "s": {
@@ -728,7 +728,8 @@
    "n": "Um24b9jr32VMLyyKHl7PENQxwuZEqOsjtSAI/uHZGl7YKeBlLNflhKRtMZ6GqO2ufxEx15JbLAfvNHSwbbLJtvDnUyk+Oy553EJvJQH746eLgCJgNS3rCVBKbIyAbJhwQ00=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "bfe940eefd5f850a": {
@@ -775,7 +776,7 @@
    }
   },
   "c4b0414079ae8fd0": {
-   "listed": false,
+   "listed": true,
    "n": "zreK2n9pRzr/ibWVN9FjzriRGKPNldYWxEVtfi6utgs6R0IgCMtIifd7k7XH4J5WQkuLqilAX4SIs/rrIGXZdGtBIBE4vqlgiO385Nro49k=",
    "p": "愛知県",
    "s": {
@@ -917,11 +918,12 @@
    }
   },
   "e9481aff494e620c": {
-   "listed": false,
+   "listed": true,
    "n": "PC4Qa5ht4dz8+xfl0qVRVMNlQmYaImUIbVQ3ldoxE0QOhQ5NA0bpC8eQrtznqX7/D1Uu/IskbqWH2xrrQPloFwiXS/MkVJG2WcR93gvl//I4zQaM9PbbfgDNBOEbiGbbyoCgt3yeIUDkW8J+tBvuPXj4wgjg71YIrsfHcPfH07m89Xo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "ead0688295b2933b": {
@@ -1001,7 +1003,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 00:10",
+ "all_checked_at": "2026-12-15 00:15",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1045,6 +1047,15 @@
    "オフライン",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-15 00:15",
+   "10d6205b1199c633",
+   "",
+   "2026-11-24 18:03:04",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
   ]
  ],
  "queries": [
@@ -1087,19 +1098,22 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-12-14 13:10",
    "kire_mark": [
     "1"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-24 18:03:04"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "q": "81fa11d56fb606ae",
    "s": {
     "1": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-24 18:03:04",
+    "since": "2026-12-15 00:15"
    }
   },
   "17efcfafbc50d2b9": {
