@@ -216,8 +216,7 @@
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "3b3fc1ad6e3385a8": {
@@ -596,7 +595,7 @@
    "n": "xAl2N5qoDpScFuwN/JG70wsRAlx2qS9nRWnoA1OoQRQ91E1Qa3YORb+5oaiFfvS120hiCfkk4WeLnJgmyag9izgEeqFqOOSomOTANDv+bySyc1yEqBlZ9L7WbrmbuT8HWnGeDxQuww==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "a036d3550f03d502": {
@@ -1007,12 +1006,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 16:56",
+ "all_checked_at": "2026-12-15 17:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-15 16",
+ "hourly_last": "2026-12-15 17",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1204,14 +1203,16 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
+   "gone_m": {
+    "2": "2026-11-23 09:43:05"
+   },
    "kire_mark": [
     "1",
     "2"
    ],
    "listed": true,
    "m": {
-    "1": "2026-11-25 09:43:25",
-    "2": "2026-11-23 09:43:05"
+    "1": "2026-11-25 09:43:25"
    },
    "miss": 0,
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
@@ -1592,7 +1593,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-15 16:30",
+  "bucket": "2026-12-15 17:00",
   "last_ts": 1797315150,
   "seen": [
    "2132469338292777213",
