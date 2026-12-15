@@ -5,7 +5,7 @@
    "n": "t87tW1fgTrrjg56r706r8ji9Cc5AmDYvMavNa/ACYrpFMS4o7KSYiyL/zDTK57xQbrm6PT42LdoYvEaN6PBlqhPwtgP/T8EpIoO7KLj2UKsktvUsHCHP4LZ8yYvJcqJXSJhEnNbCPzljANixMrXB5ng6/kN+wjg0",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "03652f129abd40ae": {
@@ -234,7 +234,7 @@
    "n": "LLHGTzKlZBxG68J923lkJiMDhFUei9zdzlembr37F+FBmbevStO4mXymbvxRUKtsAJjPSeBhoZJC0jlRDxU2",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "44626375397636ac": {
@@ -251,7 +251,7 @@
    "p": "愛知県",
    "s": {
     "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "4c046f1a21d20d1f": {
@@ -1004,7 +1004,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 11:20",
+ "all_checked_at": "2026-12-15 11:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1599,7 +1599,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-15 11:00",
+  "bucket": "2026-12-15 11:30",
   "last_ts": 1797294647,
   "seen": [
    "2132469338292777213",
