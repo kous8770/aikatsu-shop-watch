@@ -213,11 +213,12 @@
    }
   },
   "3b37135838a8795c": {
-   "listed": false,
+   "listed": true,
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "3b3fc1ad6e3385a8": {
@@ -270,7 +271,7 @@
    }
   },
   "4dbdb521e16d2dc4": {
-   "listed": false,
+   "listed": true,
    "n": "PGclrDXVsUGGicHf8mdhzLroMItWPcMzvo5uKC/grU8AcPEHwAgFcQcc8k1mNueB5Bg35erIgF7uRgDDKh/dWsmy9Ha+bvdFOGUELmuqX2uGppKlzBOZ+O+7RdxhfB9rhQ==",
    "p": "愛知県",
    "s": {
@@ -295,7 +296,7 @@
    }
   },
   "52c4813520946b1a": {
-   "listed": false,
+   "listed": true,
    "n": "zTFCLJTS6Ne5BSx3ayFjEpd7Lhf0tyw6wEEcPrKhlmmCxovU9L/egqVcgUvxq3+5UjGQO/rBNaNs6qZTOA+YrRtA",
    "p": "岐阜県",
    "s": {
@@ -600,7 +601,7 @@
    }
   },
   "a036d3550f03d502": {
-   "listed": false,
+   "listed": true,
    "n": "oh0e6EGhutJJqpoLYNJGb0SOdAAUHAA4f2htDXz2h2zTZ9cnq2sASo4WWTaqRlh2IOR8IC0zaHmiTu6hEkifdcFvhR5VIroKJHR1DATPolNJ7BDauQD19xhWWvrBPNhAj0IH0fEHZtJxTs42nnjkrKg4Zo0tGForvagTsvWMQvul/BMq8eI=",
    "p": "愛知県",
    "s": {
@@ -820,7 +821,7 @@
    }
   },
   "d009c50cf3a0f33c": {
-   "listed": false,
+   "listed": true,
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "p": "愛知県",
    "s": {
@@ -1007,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 00:10",
+ "all_checked_at": "2026-12-16 00:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1060,6 +1061,24 @@
    "オフライン",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-16 00:20",
+   "3b37135838a8795c",
+   "",
+   "2026-11-25 09:43:25",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
+  ],
+  [
+   "2026-12-16 00:20",
+   "d009c50cf3a0f33c",
+   "",
+   "2026-11-23 10:03:25",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
   ]
  ],
  "queries": [
@@ -1250,24 +1269,25 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
-   "gone_at": "2026-12-15 21:00",
-   "gone_m": {
-    "2": "2026-11-23 09:43:05"
-   },
    "kire_mark": [
     "1",
     "2"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
-    "1": "2026-11-25 09:43:25"
+    "1": "2026-11-25 09:43:25",
+    "2": "2026-11-23 09:43:05"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "q": "277bd131f15abc71",
    "s": {
     "1": "オフライン",
     "2": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-25 09:43:25",
+    "since": "2026-12-16 00:20"
    }
   },
   "44626375397636ac": {
@@ -1506,16 +1526,19 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-12-15 10:14",
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-23 10:03:25"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "q": "98504cca81d75840",
    "s": {
     "1": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-23 10:03:25",
+    "since": "2026-12-16 00:20"
    }
   },
   "d3ce31f58e2c9144": {
