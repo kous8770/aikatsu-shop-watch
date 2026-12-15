@@ -42,13 +42,13 @@
    }
   },
   "108784a5ea6f0618": {
-   "listed": false,
+   "listed": true,
    "n": "3ltflHzwmjMn4DfIvODnPY+MBTvHWqEIv3rD2qhROm2rhhCoVnW3wKwq+xBkRhV23oknY/K7uLBctuaZsYVUuaXmyqIbvA7EvPUAWRjM2ShVuokhOe7rcEmD0MkFGZcJQWXHeoarbVrS",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン"
+    "1": "カード切れ停止中",
+    "2": "カード切れ停止中",
+    "3": "カード切れ停止中"
    }
   },
   "10d6205b1199c633": {
@@ -77,11 +77,11 @@
    }
   },
   "1c5acdd156e549ff": {
-   "listed": false,
+   "listed": true,
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "1d8bfaf9aa7dee3b": {
@@ -182,7 +182,7 @@
    "n": "U04wIW7TpeqLQ/s8hXp1GT9t6cGsujfNsU/MRRxOdXbhN+97jwIRqs3AcN6MxU/H9E7vAGlnL/25GN8yqlT1Dpz+e5leyTHPHQ==",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "36d9c6fa4fc89669": {
@@ -449,9 +449,9 @@
    "n": "VZA1wgxFEynnYKh0tSUsqWtSKXUFYa89lMb7RE9sVGUvPZ6JFr3WwheBCvOfOdbCxu/y8pMvfxlxZ3+Vq6yQW44eDxOQATFrZa2IBBaWWuKur9ZtuVmA9fZFVAmMEA==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中",
+    "3": "稼働中"
    }
   },
   "820a08bea8821bc4": {
@@ -524,8 +524,8 @@
    "n": "CFS+or8a9bD1XUuuE4hsNh767h9usQq+2uREzWI2FQSO7F4vfFzNmHiWXJkP5vrK/1KpQuHwBGLIDGkpcc1oJkMoUGoL+vnBsIPo5FCNXILEYiJK9dP0KhHoLjhOcukb6akRq8tR",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "9230a9ef225928a4": {
@@ -610,7 +610,7 @@
    "n": "xBSqhvyNi1Cmi+Sx7pyuJyg8LsbIOvQHA0irI/EhH3p22iW/zG7p1ofBgG3wqqr120q60vtVptQ2ga7im83uZhFjZFIm44r5THPS7AdD7/aBWGQvFFku964V88ernQrYcdUALg==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "a994321b68a98b49": {
@@ -695,8 +695,8 @@
    "n": "QnU48y1SK18Yk0S/EA3ZmqSmsTLV1s6+jm1AAtXV1J30u3bcUfzDxKPu0Z2Cjj5kbcaxY/VrxIjq3VYcTuPx5VirNoOGN5WxVZ4bobA657HnU+jcpzbn8ZGqI/pGoeTffU4=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "b4f29e39a5243d5a": {
@@ -1002,7 +1002,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 10:14",
+ "all_checked_at": "2026-12-15 10:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1089,23 +1089,18 @@
    "c": {
     "1": "１弾・１弾"
    },
-   "gone_at": "2026-12-13 00:50",
    "kire_mark": [
     "1"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-25 09:43:35"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "q": "573e4cc571566eae",
    "s": {
-    "1": "オフライン"
-   },
-   "wait_run": {
-    "before": "2026-11-25 09:43:35",
-    "since": "2026-12-13 00:19"
+    "1": "稼働中"
    }
   },
   "2150fe2da1c9e482": {
@@ -1331,9 +1326,9 @@
    "n": "VZA1wgxFEynnYKh0tSUsqWtSKXUFYa89lMb7RE9sVGUvPZ6JFr3WwheBCvOfOdbCxu/y8pMvfxlxZ3+Vq6yQW44eDxOQATFrZa2IBBaWWuKur9ZtuVmA9fZFVAmMEA==",
    "q": "3b2f29ed21a45173",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中",
+    "3": "稼働中"
    }
   },
   "91d338142183a9c1": {
