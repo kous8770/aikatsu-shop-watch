@@ -9,11 +9,11 @@
    }
   },
   "03652f129abd40ae": {
-   "listed": false,
+   "listed": true,
    "n": "v25ERQwT8j072o/bEB43f8TlVt6NsamdRPNklq/RL2wm2vI49CAYznnKrKAdbuSTa3OcXZQbSGwMvkguYq7rzOEsuU+zK9vkoCD7V0qeJywtvgr5MOp8xF7bA48G0k95mmICkwSzyziXXZBp/v2jkg==",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "0456cd972c4bb4d3": {
@@ -452,7 +452,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "カード切れ停止中"
+    "3": "稼働中"
    }
   },
   "820a08bea8821bc4": {
@@ -732,7 +732,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "カード切れ停止中"
    }
   },
   "bfe940eefd5f850a": {
@@ -960,7 +960,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "f9dfeb04d5a68dac": {
@@ -1007,7 +1007,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 15:10",
+ "all_checked_at": "2026-12-15 15:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1314,9 +1314,6 @@
     "2": "１弾・１弾",
     "3": "１弾・１弾"
    },
-   "kire_mark": [
-    "3"
-   ],
    "listed": true,
    "m": {
     "1": "2026-11-25 12:43:04",
@@ -1329,7 +1326,7 @@
    "s": {
     "1": "稼働中",
     "2": "稼働中",
-    "3": "カード切れ停止中"
+    "3": "稼働中"
    }
   },
   "91d338142183a9c1": {
@@ -1552,7 +1549,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "q": "cd660c6c67abe605",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "fbdc4d0809bba5d8": {
