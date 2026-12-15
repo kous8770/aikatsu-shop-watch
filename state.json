@@ -73,7 +73,7 @@
    "p": "岐阜県",
    "s": {
     "1": "オフライン",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "1c5acdd156e549ff": {
@@ -950,8 +950,8 @@
    "n": "EapfR9pztyoLlPxpzUJHlpOO7oOAtH/8oAirYN67lk3i2dbbajF66YtRKdpFjEO9R13CgAO+dkay9fMTqi90buXUJdEn7xFNcmb5ANiy9kUjzBmPRmS56zNQB5p+bPijDP/LAjPc3P90oElKzeS4GMldl1wNGQpOvB1u",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "f7e4190e4845b1aa": {
@@ -1006,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-15 17:20",
+ "all_checked_at": "2026-12-15 17:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1593,7 +1593,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-15 17:00",
+  "bucket": "2026-12-15 17:30",
   "last_ts": 1797315150,
   "seen": [
    "2132469338292777213",
