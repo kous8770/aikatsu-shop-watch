@@ -5,7 +5,7 @@
    "n": "t87tW1fgTrrjg56r706r8ji9Cc5AmDYvMavNa/ACYrpFMS4o7KSYiyL/zDTK57xQbrm6PT42LdoYvEaN6PBlqhPwtgP/T8EpIoO7KLj2UKsktvUsHCHP4LZ8yYvJcqJXSJhEnNbCPzljANixMrXB5ng6/kN+wjg0",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "03652f129abd40ae": {
@@ -613,7 +613,7 @@
    "n": "xBSqhvyNi1Cmi+Sx7pyuJyg8LsbIOvQHA0irI/EhH3p22iW/zG7p1ofBgG3wqqr120q60vtVptQ2ga7im83uZhFjZFIm44r5THPS7AdD7/aBWGQvFFku964V88ernQrYcdUALg==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "a994321b68a98b49": {
@@ -707,7 +707,7 @@
    "n": "XcCyyF0zbY2NkVX4elgqP2yTCdc3a+A5cF4HaFZB03ofjw9Pws2/R5+1/a/gwYsYvoyl/58H15T/l4FZ56RxEKTBneUQzp5I7fv+Dto0fI+CFV7J3Yk=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "b53f078a70859a18": {
@@ -746,11 +746,12 @@
    }
   },
   "c106be75e52ed8e7": {
-   "listed": false,
+   "listed": true,
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "c18b1b51c9edabf6": {
@@ -850,8 +851,8 @@
    "n": "G6iIYPrK1wikMhWreguImaCF/yFygmmd1sENi+KvoEjJ5a0x4w+GsOAfgFduW+p9loBjTRFarbrPRzNjNOHVwMyM819jJO/otczmMeWLTr8GjtozM82RLWM6LgdAJTeyQQNlfCXVro1Yvdm1c08weBBrEWDMnBsO1Q3w5vD8ZEDdKNMVPyU9KMiRx4ZEhQx2Main64zOARtNNrBTMA8ULTPSCJ7qt62GU3fXm2kQ6ZLTjw==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
-    "2": "稼働中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "d8005cea4344d2a9": {
@@ -1007,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 21:21",
+ "all_checked_at": "2026-12-16 21:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1451,15 +1452,12 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
-   "gone_at": "2026-12-16 21:20",
-   "gone_m": {
+   "listed": true,
+   "m": {
+    "1": "2026-11-24 10:03:34",
     "2": "2026-11-24 10:03:33"
    },
-   "listed": false,
-   "m": {
-    "1": "2026-11-24 10:03:34"
-   },
-   "miss": 3,
+   "miss": 0,
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
    "q": "1042bc2ba359b418",
    "s": {
@@ -1468,7 +1466,7 @@
    },
    "wait_run": {
     "before": "2026-11-24 10:03:34",
-    "since": "2026-12-16 20:30"
+    "since": "2026-12-16 21:30"
    }
   },
   "d009c50cf3a0f33c": {
@@ -1611,9 +1609,10 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-16 21:00",
-  "last_ts": 1797421080,
+  "bucket": "2026-12-16 21:30",
+  "last_ts": 1797424161,
   "seen": [
+   "2133177659257729283",
    "2133148028806836244",
    "2132791914604970084",
    "2132469338292777213",
@@ -1652,7 +1651,6 @@
    "2125126816126173393",
    "2124687579241222243",
    "2124677522491363499",
-   "2124519377878004223",
    "2133164736598716608",
    "2133139255333629979",
    "2133078496545309140",
@@ -1697,6 +1695,7 @@
    "2132644238580162959",
    "2130844765776388416",
    "2120704764686340275",
+   "2124519377878004223",
    "2123249471559733282",
    "2124387929774830063",
    "2123230206681067801",
