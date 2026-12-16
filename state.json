@@ -426,7 +426,7 @@
    "p": "愛知県",
    "s": {
     "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "2": "オフライン"
    }
   },
   "7dd6591d169d668d": {
@@ -560,7 +560,7 @@
    "n": "/KHSdptyWE5UdFLtnnsP5xr497K1onIa8yxOHb8/Qt3ml2bQi8B2B/qQxdIMe1u0oaVeZ/0Cvs3oRk+1CWabhBdMvNNnO61jTFGFBPsg6UxvlGXuyVC63EquPvs=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "9716abd3748b0a23": {
@@ -793,7 +793,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "オフライン"
    }
   },
   "ca1c9a724ef30db8": {
@@ -919,7 +919,7 @@
    "n": "HjZjDNYiJbmDlGgHPUgPvbVWrpO+pko8AZN+whGNCE/YbHDEvyC3kQo2QBxvY5Obmp0om4T4RPoT5uuPy7XO52jXoIx5zbC2W6i1HQywYLDZhk9pMnU8x7tngQo9WaCOdjAE",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "e9481aff494e620c": {
@@ -1008,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 18:20",
+ "all_checked_at": "2026-12-16 18:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1608,7 +1608,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-16 18:00",
+  "bucket": "2026-12-16 18:30",
   "last_ts": 1797406699,
   "seen": [
    "2132791914604970084",
