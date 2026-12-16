@@ -133,7 +133,7 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中",
+    "2": "オフライン",
     "3": "オフライン",
     "4": "稼働中"
    }
@@ -469,7 +469,7 @@
    "n": "1ISBAPLxBJrpZy0H+QPG7DbrTYgAdlJdzY+Rv1+duROMVBMA3M7eoUwQo3+r5nAKAHx+KuHxKeLaR9nJUfnDSrRlByUd+tMMaNQR0DKETUNscPAYMS4w8BVvis4PDDJJSSommoW5+So=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "831c7b8a04da4832": {
@@ -569,7 +569,7 @@
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "カード切れ停止中"
    }
   },
   "97e7bba2fdbbfad1": {
@@ -732,8 +732,8 @@
    "n": "Um24b9jr32VMLyyKHl7PENQxwuZEqOsjtSAI/uHZGl7YKeBlLNflhKRtMZ6GqO2ufxEx15JbLAfvNHSwbbLJtvDnUyk+Oy553EJvJQH746eLgCJgNS3rCVBKbIyAbJhwQ00=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "カード切れ停止中",
+    "2": "カード切れ停止中"
    }
   },
   "bfe940eefd5f850a": {
@@ -842,8 +842,8 @@
    "n": "bDmNfZiSOfotAenbQ6XDiLf15ZkgHk0LCPYokq74fqI0eU91xTWnurzS7zOESeXE4z3vlspV8b8J3/bT0P7NkKj6/t/waC1xNeLSFdMw4upGOPxoN/3Na42hWEqVENdJAEpSf4z1++Bw4eOTGRu8AvAHpxOrNPYyPwSSee7HZrp+bA+Bi1rl/a4+RWgpbOQCPwA8bu2AMea+yckhkVpBa43P3KQ=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "カード切れ停止中",
+    "2": "カード切れ停止中"
    }
   },
   "d7a686ed5fe8396f": {
@@ -1000,20 +1000,20 @@
    }
   },
   "ffafbf5ed81b38a9": {
-   "listed": false,
+   "listed": true,
    "n": "3Yhiq1O0z1aTgSPM0RTIQ9+oK5m5V1EoLI1BWNVIz3QTA9FBr8WKj90Yl8OFMYFaDCs/rdhodngdqPREzwNsATuVWE8/6O6e2NDeOYn4uGFghSy19ATmMBorubCauHOq/VGSyS6QDtTvz/+jR+9u71d9QBO4Xva1SF+XqjIZzc76",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   }
  },
- "all_checked_at": "2026-12-16 14:50",
+ "all_checked_at": "2026-12-16 15:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-16 14",
+ "hourly_last": "2026-12-16 15",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1152,7 +1152,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中",
+    "2": "オフライン",
     "3": "オフライン",
     "4": "稼働中"
    }
@@ -1606,8 +1606,8 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-16 14:30",
-  "last_ts": 1797352074,
+  "bucket": "2026-12-16 15:00",
+  "last_ts": 1797400518,
   "seen": [
    "2132791914604970084",
    "2132469338292777213",
@@ -1648,6 +1648,7 @@
    "2124677522491363499",
    "2124519377878004223",
    "2124387929774830063",
+   "2133078496545309140",
    "2132875307552313390",
    "2132720437507535018",
    "2132634439939485849",
@@ -1686,10 +1687,10 @@
    "2123301145515073557",
    "2123249471559733282",
    "2122595369012052141",
-   "2122547059886784569",
    "2132687206540292341",
    "2130844765776388416",
    "2120704764686340275",
+   "2122547059886784569",
    "2123230206681067801",
    "2124370262133203056",
    "2122195121198469179",
