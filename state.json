@@ -133,7 +133,7 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "オフライン",
+    "2": "カード切れ停止中",
     "3": "オフライン",
     "4": "稼働中"
    }
@@ -374,7 +374,7 @@
    "n": "eoRf2GAwAAsjO9jekLYl18IZPhD17SBnYQyFu/8zJC47N5sT0/Q3CVADVE3dQO541LverNX1w3n3s16Uyqw9xOvfEe3uMf0vl3RvgAu3Ay9Mdku0u9w9OaJQ6NOSWChhqRySSdzkaJaTDCN35JMR+g==",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "オフライン",
     "2": "オフライン"
    }
   },
@@ -481,11 +481,11 @@
    }
   },
   "86656f0de4d93f10": {
-   "listed": false,
+   "listed": true,
    "n": "dixUhP5iAJ5fdMIJm+6hiilX8i0gKV7IFfHCbwNsCaIlENLfj0wtOOom/+Xz8OAL6YPB6MZYth7LXC1icKOtcV0uJwMgqH8v/EC0rYCPboc4NGA=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "8bffe5fb4c72a344": {
@@ -634,11 +634,11 @@
    }
   },
   "aae49bfb2df02881": {
-   "listed": false,
+   "listed": true,
    "n": "CxQYtZ3ln2XqYLUcWt2vbAjbgNkkEECUXevOsnOVECzGm/j8J9jXXNgxd3if3gIgS1+ksNX2aqLUSez5V5XvjkB50ASzMoeXle8=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "ab2a59ff205cbda4": {
@@ -944,7 +944,7 @@
    "n": "HeK78Fl7QfJ4rgGzsXMl2ew9YjE1zDcO1VebifX9aIMer2JGlyZ5uEvrgAy0V8cPTNy+TOqXrqxrGf3LvikAI45Lr1jAdLJyr0rfugb8CtlqshAklK6krq6VgeIBRt0yK7YTWfLQSQ0X+lNx+nz4H9SwUUyO1g==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "f3c18392e0eb95a3": {
@@ -1008,12 +1008,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 13:50",
+ "all_checked_at": "2026-12-16 14:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-16 13",
+ "hourly_last": "2026-12-16 14",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1152,7 +1152,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "稼働中",
-    "2": "オフライン",
+    "2": "カード切れ停止中",
     "3": "オフライン",
     "4": "稼働中"
    }
@@ -1607,7 +1607,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-16 13:30",
+  "bucket": "2026-12-16 14:00",
   "last_ts": 1797352074,
   "seen": [
    "2132791914604970084",
