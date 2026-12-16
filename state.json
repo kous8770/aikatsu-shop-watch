@@ -1457,12 +1457,13 @@
     "1": "１弾・１弾",
     "2": "１弾・１弾"
    },
-   "listed": true,
+   "gone_at": "2026-12-16 20:00",
+   "listed": false,
    "m": {
     "1": "2026-11-24 10:03:34",
     "2": "2026-11-24 10:03:33"
    },
-   "miss": 2,
+   "miss": 3,
    "n": "2p9/ur9qAdBRMnbF70ieWkIXvptnggkO4UETPPpPOSNEje6Q0YNU4m3OfG2w2DXhpsVSU8KmYFfTeTTVK2QibL614b/apGdwXlXLcWF07S9jCP9SMiOwmTSdNhlz/cpSIaEjheUaOvhM5jkJyaz7vvnGaY90LTBB1+bAKs8WLTVWlrgqQPLUBJQbBDo=",
    "q": "1042bc2ba359b418",
    "s": {
