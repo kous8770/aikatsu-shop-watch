@@ -133,7 +133,9 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中"
+    "2": "オフライン",
+    "3": "オフライン",
+    "4": "カード切れ停止中"
    }
   },
   "2c7aa8251e9ed67a": {
@@ -301,11 +303,11 @@
    }
   },
   "54cee7cf0f87125d": {
-   "listed": false,
+   "listed": true,
    "n": "EiTfnK2ZKi6q65BOPcNSdavrzjjOIOkbtsGn9xb5QT89j4KknEO/4UYRe/t2ew==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "591e39e6fa0a360b": {
@@ -435,12 +437,12 @@
    }
   },
   "7dedb5461944cf3e": {
-   "listed": false,
+   "listed": true,
    "n": "N4y5eQyNxb3U1osU3HOtYZDE85mHfg8hcwoA34Z/tOI0SFRY9/KW6EUi0cfd+Umk4CpieGwipFw9nqv/63utFHHpEPT9JbtRuqxS7fmv+g==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "8151ddfbc058bf90": {
@@ -473,7 +475,7 @@
    "n": "+/ATaTihrf0/D/kMdCoZzcL82zgxA+nlxTCkM4XtRxQZ6BUlTH2CrH6x5fJgScoxQI+nH5eK1jvMRSGiPPCkz/UPbnm1U/NtSjylqNwvZCZryc8mTAum7CPSY6bLWQHhT3U/TZVO9g==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "カード切れ停止中"
    }
   },
   "86656f0de4d93f10": {
@@ -573,9 +575,9 @@
    "n": "/M6VC0hED1KihOVK2+XgwgipeRxbztNmMD6z/8BYBoGTwrcmrU54uPEzHe0eRgHzQi/eoTMoZbYp6ZLO81qy+fTgblM3qpm95mngN5X7Vr4RwGlnCWP+qYziLBOWVLFzFjLAZKrwhdY+cWFShjeRrVhFSok=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "カード切れ停止中",
-    "3": "カード切れ停止中"
+    "1": "オフライン",
+    "2": "オフライン",
+    "3": "オフライン"
    }
   },
   "9bd719a80c2d8165": {
@@ -609,7 +611,7 @@
    "n": "xBSqhvyNi1Cmi+Sx7pyuJyg8LsbIOvQHA0irI/EhH3p22iW/zG7p1ofBgG3wqqr120q60vtVptQ2ga7im83uZhFjZFIm44r5THPS7AdD7/aBWGQvFFku964V88ernQrYcdUALg==",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "a994321b68a98b49": {
@@ -711,7 +713,7 @@
    "n": "KrZpO8nMQRiMgwnCYUor6FzDdo9XOpL1bhjlPE3k4qHJfAYqMy/wV8yrPBMu+IoK4Qbb21XJgITmMUhWhAOzlAfT0YxWgy/z0D9sC311tD4WQP3kuTYL0as=",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
+    "1": "カード切れ停止中",
     "2": "カード切れ停止中"
    }
   },
@@ -868,11 +870,11 @@
    }
   },
   "da19057e62856ab8": {
-   "listed": false,
+   "listed": true,
    "n": "aCmnp4VUZt1CvtRoCOXRXXgRypYDoBGHTPO3xz14JAeqZJCHtaxDQIKAaC8F+uUENYrryTZUytYzg0Lx94zxP67/+FrruXnGnHAMfmhizJzLfgNRG40iMJpwS7ShfA==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "dcab1163e1c5d97d": {
@@ -957,7 +959,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "f9dfeb04d5a68dac": {
@@ -1004,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 23:10",
+ "all_checked_at": "2026-12-16 23:16",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1127,6 +1129,42 @@
    "2",
    "オフライン",
    "カード切れ停止中",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-16 23:16",
+   "289657c496a09895",
+   "3",
+   "2026-11-25 09:23:04",
+   "",
+   "",
+   "台が戻った（時刻なし）"
+  ],
+  [
+   "2026-12-16 23:16",
+   "289657c496a09895",
+   "4",
+   "2026-11-25 09:23:04",
+   "",
+   "",
+   "台が戻った（時刻なし）"
+  ],
+  [
+   "2026-12-16 23:16",
+   "289657c496a09895",
+   "2",
+   "カード切れ停止中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-16 23:16",
+   "f7e4190e4845b1aa",
+   "1",
+   "カード切れ停止中",
+   "オフライン",
    "",
    "状態が変わった"
   ]
@@ -1256,10 +1294,6 @@
     "3": "１弾・１弾",
     "4": "１弾・１弾"
    },
-   "gone_m": {
-    "3": "2026-11-25 09:23:04",
-    "4": "2026-11-25 09:23:04"
-   },
    "kire_mark": [
     "2",
     "3",
@@ -1268,14 +1302,16 @@
    "listed": true,
    "m": {
     "1": "2026-11-25 09:23:04",
-    "2": "2026-11-25 09:23:04"
+    "2": "2026-11-25 09:23:04",
+    "3": "2026-11-25 09:23:04",
+    "4": "2026-11-25 09:23:04"
    },
    "miss": 0,
    "n": "tVKX+ZWuK8GIRccOvVa8zxU7yBTwkdrD9k3vV0F3yfa9dgITUBQQ6O9u0YofU/jr8MSThoALv07fVPQwDU831fJkJLrukyLmoYX+zal1fBYWYYSBxmJRrMR020hlbDgFoTE2GlTajNLIcT0MjISjfUWMzfd+0QGXIB0=",
    "q": "277bd131f15abc71",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中",
+    "2": "オフライン",
     "3": "オフライン",
     "4": "カード切れ停止中"
    }
@@ -1697,7 +1733,7 @@
    "n": "QV8d0+DHFWLHdA3hGeIESlvZlquH7Ngutl89KzjIIBO68AGXh66jIrLaPgs96z4jMjnE0/P5qEGfMLm6knMSF7IkfHtkS6S00QoEB7lI4D/S20DTSfBhw2iwuAjskeaoHqsyWkqxFCyO11hOESA=",
    "q": "cd660c6c67abe605",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "fbdc4d0809bba5d8": {
