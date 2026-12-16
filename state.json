@@ -171,7 +171,7 @@
    }
   },
   "3366c07e20f06dc8": {
-   "listed": false,
+   "listed": true,
    "n": "Re6LKPhq5MXzw+RYjnafo0+I/1jyJ5Jnip/WUSuJVh+SRQWUSlDBikKgj4MyYGUws2txRy/s42o+DSonWw4+LyBAkgqz010Pbc200kVloIWC9tr3Z/rgyrLxD+Jvm0Kg/yOP7oV/m/mTEKdUVA==",
    "p": "愛知県",
    "s": {
@@ -579,7 +579,7 @@
    "s": {
     "1": "オフライン",
     "2": "カード切れ停止中",
-    "3": "カード切れ停止中"
+    "3": "オフライン"
    }
   },
   "9bd719a80c2d8165": {
@@ -923,12 +923,11 @@
    }
   },
   "e9481aff494e620c": {
-   "listed": false,
+   "listed": true,
    "n": "PC4Qa5ht4dz8+xfl0qVRVMNlQmYaImUIbVQ3ldoxE0QOhQ5NA0bpC8eQrtznqX7/D1Uu/IskbqWH2xrrQPloFwiXS/MkVJG2WcR93gvl//I4zQaM9PbbfgDNBOEbiGbbyoCgt3yeIUDkW8J+tBvuPXj4wgjg71YIrsfHcPfH07m89Xo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "オフライン"
    }
   },
   "ead0688295b2933b": {
@@ -1008,7 +1007,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-16 16:28",
+ "all_checked_at": "2026-12-16 16:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1610,7 +1609,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-16 16:00",
+  "bucket": "2026-12-16 16:30",
   "last_ts": 1797400518,
   "seen": [
    "2132791914604970084",
@@ -1692,6 +1691,7 @@
    "2123249471559733282",
    "2122595369012052141",
    "2132687206540292341",
+   "2132644238580162959",
    "2130844765776388416",
    "2120704764686340275",
    "2122547059886784569",
