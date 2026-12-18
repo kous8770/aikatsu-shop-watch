@@ -991,7 +991,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "fd78124ef5c6d41b": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-19 05:13",
+ "all_checked_at": "2026-12-19 05:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1413,6 +1413,15 @@
    "1",
    "稼働中",
    "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-19 05:20",
+   "fc59e391aa15647a",
+   "1",
+   "オフライン",
+   "稼働中",
    "",
    "状態が変わった"
   ]
@@ -1890,7 +1899,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "q": "80eef005f12067ba",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   }
  },
