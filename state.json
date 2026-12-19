@@ -30,7 +30,7 @@
    "n": "9XYTjilO0qKGsVtH8kBLC90eTrYSoH1ha1TaZCAsrRnBJv5pqlvzIKDkCgoieQoa9O4salGI+U8ncJzNqL44VoD4lWi+PMwl2bc18VWZ+zU=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "0ca1b93fbfd51d46": {
@@ -193,7 +193,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "39b7bad74341449c": {
@@ -219,8 +219,8 @@
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "p": "岐阜県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "3b3fc1ad6e3385a8": {
@@ -228,7 +228,7 @@
    "n": "d8/21Ija2ZJYNnXCtNyztvvWiQ9lp8umRV7ziUrfOmxHn/k5gqnWgN/oCRoBU8TVCtj3vJx0iAda/4Vb5rFo9u/uhwFZpq0oToTNFyhrv8yWE5xWvXxpjoJJe/k2qO4AfFkTEF70X3TVXzk/cqc=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "444a5628f378b8bd": {
@@ -261,7 +261,7 @@
    "n": "Z5hOjve6/8oDEapIxMbFvGLVf5Cpe15X9IM7fKyNEx+rlbGvOgwUrFBlM2jPy5cEC5brWp/3tReG6K9zAiEwrOy28xXtb9ch0DKS2rNUr6xY/SuKROTT5kbq89tdBXhJ65PXO7E7uaVMcVA=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "4d5ebac3bc1d5c31": {
@@ -368,7 +368,7 @@
    "n": "2gu4XXFjzta21vBuc1lJRzAbfOq86Fb0XCVXZlaZvQ6SvCnpy4p7iL6JuDy0JlY9o0oBA17RML/3J3/iSFGER9cCHudQVfm+L2y3rMLhAlZsvA+xYRc=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "69f29593f97832ad": {
@@ -410,7 +410,7 @@
    "n": "d44mcBvYngZlm2TwONKgc2NZBQK+dg100XWiJXATztvzwmhT21WIT4jD9bK7ssINCXmgwuHJexPivv4LUYg8yjo3c0wgMwA1usfoPKOBLh+C913WIZNVC3Nw4+BFsOJ0TilGNxINQqL4mQfqSqPOoQWJVQYlUyd8WoQ=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -545,8 +545,8 @@
    "n": "P+vHWcuCSpe8vCRzPw8oZVsc2I6F0mt8nrohLyhSkqPav1b2dT/ruuAOJgFnElxZUVszfEmEotPO83GumPmPjt4ZsLIJ6V4r5g0rd3sC944SBNUZ/m9ILNECGP/nOnvdFkLv0rqJxWDH1QWb7O/4dXggVxPo",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "94527e1bfbd0bd3c": {
@@ -579,7 +579,7 @@
    "n": "/M6VC0hED1KihOVK2+XgwgipeRxbztNmMD6z/8BYBoGTwrcmrU54uPEzHe0eRgHzQi/eoTMoZbYp6ZLO81qy+fTgblM3qpm95mngN5X7Vr4RwGlnCWP+qYziLBOWVLFzFjLAZKrwhdY+cWFShjeRrVhFSok=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "オフライン",
     "2": "稼働中",
     "3": "稼働中"
    }
@@ -735,7 +735,7 @@
    "n": "Um24b9jr32VMLyyKHl7PENQxwuZEqOsjtSAI/uHZGl7YKeBlLNflhKRtMZ6GqO2ufxEx15JbLAfvNHSwbbLJtvDnUyk+Oy553EJvJQH746eLgCJgNS3rCVBKbIyAbJhwQ00=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
@@ -762,7 +762,7 @@
    "n": "cvMI8p0ZS+IwNGxH03v+XzXVopICdsu8pmcyj8NBhTKNht/OvAzRdNUn46RBaS0sfY4kEf9cDVRv8tmSZ/du4c6PxpbHeDYFVSXssSb7Y2WQVb9qgA==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "c2378695a71b5efe": {
@@ -795,8 +795,8 @@
    "n": "RJ8Hd8bvQ5wspBlfO36ADdsN7LIrcE4OVCVAOD678qwM61JMQEEd7wufBs+RJPgNbCQ7Of2tNv1FyXBjHcOuGmehxe2VZEJz7p65QJrsDmMvrGLCM3fyK6I5htzXLCnm9xc6pDd8ttdsXR4rqN5b4bcKpJQjy0Rqj+Bd",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "ca1c9a724ef30db8": {
@@ -888,8 +888,8 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "オフライン",
-    "3": "オフライン"
+    "2": "稼働中",
+    "3": "稼働中"
    }
   },
   "e196d1f51636f89c": {
@@ -905,7 +905,7 @@
    "n": "ZKzfLv6sBpRzZ0wg7cdp/NEL4nbEvs2YafZNJD59+C7FANlmPuy+uyEeAJdih4lVmgtYnWONwYDudpnlPCG2DBj93Oeke+jZ+/OxJxZP+1KKq6NxVYtW8TiVJBZHNbB8",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "e79e7e799851de2e": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-19 09:40",
+ "all_checked_at": "2026-12-19 09:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1048,7 +1048,7 @@
    "n": "9XYTjilO0qKGsVtH8kBLC90eTrYSoH1ha1TaZCAsrRnBJv5pqlvzIKDkCgoieQoa9O4salGI+U8ncJzNqL44VoD4lWi+PMwl2bc18VWZ+zU=",
    "q": "573e4cc571566eae",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "10d6205b1199c633": {
@@ -1188,8 +1188,8 @@
    "n": "9LD/wBCePIwhxSk8m9UAl51UmYoZZnxbPbjStGDNNOGE5UCl8A9V3kdBtCTrS7vhWuORmVr62Kwepl2unUeo",
    "q": "277bd131f15abc71",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "44626375397636ac": {
@@ -1260,7 +1260,7 @@
    "n": "d44mcBvYngZlm2TwONKgc2NZBQK+dg100XWiJXATztvzwmhT21WIT4jD9bK7ssINCXmgwuHJexPivv4LUYg8yjo3c0wgMwA1usfoPKOBLh+C913WIZNVC3Nw4+BFsOJ0TilGNxINQqL4mQfqSqPOoQWJVQYlUyd8WoQ=",
    "q": "9e6d0450cf492a7e",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "稼働中"
    }
   },
