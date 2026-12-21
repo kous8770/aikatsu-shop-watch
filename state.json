@@ -57,7 +57,7 @@
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "17efcfafbc50d2b9": {
@@ -117,7 +117,7 @@
    "n": "DE2jOj4Oj7fWdAD+oFLB5KavcvhaB4rHGB9yH1c527+/P3S8b6iZCOR2TXvW86FUPGDDURl4frugtYJQqiarrLz4NqqHzolB5TPcs90JeW4z5XvgN8rjbPrKTnV4Ehr3A0aDZQDTIw==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "26183f5f75b0f756": {
@@ -192,8 +192,8 @@
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
-    "2": "カード切れ停止中"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "39b7bad74341449c": {
@@ -487,7 +487,7 @@
    "n": "dixUhP5iAJ5fdMIJm+6hiilX8i0gKV7IFfHCbwNsCaIlENLfj0wtOOom/+Xz8OAL6YPB6MZYth7LXC1icKOtcV0uJwMgqH8v/EC0rYCPboc4NGA=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "8bffe5fb4c72a344": {
@@ -500,7 +500,7 @@
    }
   },
   "8ce06207c9f7b748": {
-   "listed": true,
+   "listed": false,
    "n": "X7kvGyWzGC8DnMRtG6QuMlDARhiI3sPpA30lz756NZoB84OpfIasE4aGgGnwr7SNZXnP/b1H5vIm4brNV5n492qgzc191348OMw=",
    "p": "愛知県",
    "s": {
@@ -579,7 +579,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中",
+    "2": "稼働中",
     "3": "稼働中"
    }
   },
@@ -606,7 +606,7 @@
    "n": "oh0e6EGhutJJqpoLYNJGb0SOdAAUHAA4f2htDXz2h2zTZ9cnq2sASo4WWTaqRlh2IOR8IC0zaHmiTu6hEkifdcFvhR5VIroKJHR1DATPolNJ7BDauQD19xhWWvrBPNhAj0IH0fEHZtJxTs42nnjkrKg4Zo0tGForvagTsvWMQvul/BMq8eI=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "a882adb2497a4935": {
@@ -656,7 +656,7 @@
    "n": "xAjfYlBXMOJ9SsE7IoQXhhawlGwJuCeGP1Zwchw+m8agvid91Bzb6aw3Gviq+I2DkwrdLgbKSDnJ6vjQjaN/bUrv0AiWsZxLs9DQ/XWj7CBw+8Sfs+x23L17oyxCTxQrjxmutJCTymwdLLiA9Aog",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "b0fea615eb85a725": {
@@ -664,7 +664,7 @@
    "n": "Vyr8oeSyKun2vAZ6LQkUbWfs1ZdSZNxDs0KSxCH5hZrXFRrzMlXcuhiOc96zUzGetH3KYkiNrNM0+XnWadVxZOjCmW0J9al+xWN/DhjoHi2LXOC5Mh6Em6ApVMNkanAFe8Av26Jc202HeOoEuv4=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "カード切れ停止中",
     "2": "稼働中"
    }
   },
@@ -735,7 +735,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "bfe940eefd5f850a": {
@@ -803,7 +803,7 @@
    "n": "GkC5O457bL2S+p59yZn0dU/XUFHK973F2dEpC1xGJyXE5/4j/ZUsrc5NDD5TCRU3QRgZYHn/0LXe5glz72+ddb4jq8GVWMiT14BmS8/DFYVVq6STALzusB2hUXMervDYS2Y=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "ca348c0c44521886": {
@@ -921,7 +921,7 @@
    "n": "HjZjDNYiJbmDlGgHPUgPvbVWrpO+pko8AZN+whGNCE/YbHDEvyC3kQo2QBxvY5Obmp0om4T4RPoT5uuPy7XO52jXoIx5zbC2W6i1HQywYLDZhk9pMnU8x7tngQo9WaCOdjAE",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "e9481aff494e620c": {
@@ -1010,12 +1010,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-21 16:50",
+ "all_checked_at": "2026-12-21 17:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-21 16",
+ "hourly_last": "2026-12-21 17",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1065,7 +1065,7 @@
    "n": "ZYWbF+JaIPU1NaJnhnZZGjlY1gwz+RTLDqvEwotx9dcE2Rqem1/xF6JG/H44tS+1yq+/2MkyWsupDAx8Lb31",
    "q": "81fa11d56fb606ae",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "17efcfafbc50d2b9": {
@@ -1500,7 +1500,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-21 16:30",
+  "bucket": "2026-12-21 17:00",
   "last_ts": 1797833646,
   "seen": [
    "2134895166909759750",
