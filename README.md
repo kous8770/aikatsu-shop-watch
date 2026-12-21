@@ -26,6 +26,15 @@ GitHub Actions で 10 分おきに動きます（GitHub の都合で数分〜20 
 列：確認した時刻、前回の確認（変わったのはこの 2 つの間）、県、店（ハッシュ）、台、前の状態、今の状態、排出カード、見張り中（○＝通知している店）。
 最初の回は全台を「（初回）」で残す。ほかに「（一覧に出た）」「（台が出た）」「（台が消えた）」「（一覧から消えた）」。店名は state.json の all に暗号化して覚えている。県は STATUS_LOG_PREFS（既定：愛知県,岐阜県）。
 
+## Web ページ（docs/、GitHub Pages）
+status_log.csv をもとに、愛知県・岐阜県の全店の「各台の情報」（台の状態が変わった時刻と、そのときの全台の状態）をスマホで見られるページ。
+- 見張りの回ごとに `build_site.py` が `docs/data.json` を作り直して保存する（店名は Secrets の STORES で state.json から戻す。どの店を見張っているかは出さない）。
+- ページ（`docs/index.html`）は raw.githubusercontent.com の `docs/data.json` を直接読むので、Pages を作り直さなくても数分で新しくなる。5 分ごとに読み直す。
+- 表示：稼働中は排出カードの弾（「2弾:2弾」）、ほかは「オフライン」「カード切れ停止中」。履歴は 14 日分（`SITE_DAYS`）。
+- ☆「いつもの」はその端末のブラウザだけに覚える。
+- 公開のしかた：Settings → Pages → Source を「Deploy from a branch」、Branch を `main` の `/docs` にする。URL は https://kous8770.github.io/aikatsu-shop-watch/
+- この PC で試す：`py -3 -X utf8 build_site.py` のあと `py -3 -m http.server -d docs` で http://localhost:8000/ を開く（STORES がないと店名は「店名不明」）。
+
 ## 届く通知（見出し「公式更新ウォッチ（HH:MM時点）」の 1 通にまとめる）
 | 印 | いつ |
 |---|---|
