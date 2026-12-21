@@ -134,7 +134,7 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中",
+    "2": "オフライン",
     "3": "稼働中",
     "4": "稼働中"
    }
@@ -991,7 +991,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "fd78124ef5c6d41b": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-21 16:20",
+ "all_checked_at": "2026-12-21 16:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1136,7 +1136,7 @@
    "q": "277bd131f15abc71",
    "s": {
     "1": "稼働中",
-    "2": "稼働中",
+    "2": "オフライン",
     "3": "稼働中",
     "4": "稼働中"
    }
@@ -1497,12 +1497,12 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "q": "80eef005f12067ba",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   }
  },
  "yrt": {
-  "bucket": "2026-12-21 16:00",
+  "bucket": "2026-12-21 16:30",
   "last_ts": 1797833646,
   "seen": [
    "2134895166909759750",
