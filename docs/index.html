@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アイカツ！アンコール 店舗の台の状態</title>
+<style>
+  :root {
+    --ink: #222; --sub: #666; --line: #e4e4e8; --bg: #f4f4f7; --card: #fff;
+    --accent: #c2185b; --chip: #eef0f5; --stop: #fbe4dc; --stop-ink: #7a2e17;
+    --off: #f0f0f2; --off-ink: #555; --run: #e6f0ff; --run-ink: #1d3c78; --gone: #f6f6f6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+         color: var(--ink); background: var(--bg); -webkit-text-size-adjust: 100%; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 16px 10px; }
+  h1 { font-size: 17px; margin: 0 0 4px; }
+  .meta { font-size: 13px; color: var(--sub); }
+  .meta b { color: var(--ink); }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .controls input[type=search] { flex: 1 1 180px; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab { font-size: 13px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+  .tab[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 12px; }
+  .store { background: var(--card); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; cursor: pointer; border: 1px solid var(--line); }
+  .store:focus-visible { outline: 2px solid var(--accent); }
+  .store .top { display: flex; align-items: baseline; gap: 8px; }
+  .store .name { font-weight: 700; font-size: 15px; flex: 1; }
+  .store .when { font-size: 12px; color: var(--sub); white-space: nowrap; }
+  .store .addr { font-size: 12px; color: var(--sub); margin: 2px 0 8px; }
+  .star { color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { font-size: 13px; padding: 2px 6px; border-radius: 6px; background: var(--chip); white-space: nowrap; }
+  .chip.run { background: var(--run); color: var(--run-ink); }
+  .chip.stop { background: var(--stop); color: var(--stop-ink); }
+  .chip.off { background: var(--off); color: var(--off-ink); }
+  .chip.gone { background: var(--gone); color: #999; }
+  .empty { text-align: center; color: var(--sub); padding: 40px 0; }
+  .note { font-size: 12px; color: var(--sub); margin: 16px 4px 40px; line-height: 1.6; }
+
+  dialog { width: min(720px, calc(100vw - 24px)); max-height: calc(100vh - 48px); border: none; border-radius: 14px; padding: 0; }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  .dlg { padding: 18px 18px 8px; }
+  .dlg-head { display: flex; gap: 8px; }
+  .dlg-head h2 { font-size: 18px; margin: 0; flex: 1; }
+  .close:focus { outline: none; }
+  .close { border: none; background: none; font-size: 24px; line-height: 1; cursor: pointer; color: var(--ink); padding: 0 4px; }
+  .dlg .addr { color: var(--sub); font-size: 15px; margin: 6px 0 12px; }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  .links a, .links button { color: var(--accent); text-decoration: none; background: none; border: none; font: inherit; padding: 0; cursor: pointer; }
+  .hist-head { display: flex; align-items: center; gap: 8px; margin: 14px 0 6px; }
+  .hist-head h3 { font-size: 15px; margin: 0; }
+  .badge { font-size: 13px; background: #eef5ee; padding: 2px 6px; border-radius: 4px; color: var(--sub); }
+  .badge b { color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; }
+  td { border-bottom: 1px solid var(--line); padding: 7px 0; vertical-align: top; }
+  td.t { color: var(--sub); font-size: 14px; white-space: nowrap; padding-right: 10px; font-variant-numeric: tabular-nums; width: 1%; }
+</style>
+</head>
+<body>
+<header>
+  <h1>アイカツ！アンコール 店舗の台の状態</h1>
+  <div class="meta" id="meta">読み込み中…</div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="店名・住所でしぼりこむ" autocomplete="off">
+    <div class="tabs" id="tabs"></div>
+  </div>
+</header>
+<main>
+  <div id="list"></div>
+  <p class="note">
+    公式サイトの<a href="https://dcd.aikatsu.com/encore/shoplist/" target="_blank" rel="noopener">取扱店舗</a>を10分おきに読み、台の状態が変わった時刻を並べています。
+    「2弾:2弾」は稼働中で、排出されるカードの弾です。公式は夜中（0:20ごろ）に台を一斉に稼働中に、5:00に一斉にオフラインにすることがあります。
+    ☆ の「いつもの」は、この端末だけに覚えます。
+  </p>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-name">
+  <div class="dlg">
+    <div class="dlg-head"><h2 id="dlg-name"></h2><button class="close" id="dlg-close" aria-label="閉じる">×</button></div>
+    <div class="addr" id="dlg-addr"></div>
+    <div class="links" id="dlg-links"></div>
+    <div class="hist-head"><h3>各台の情報</h3><span class="badge" id="dlg-badge"></span></div>
+    <table><tbody id="dlg-hist"></tbody></table>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+// データは GitHub に 10 分おきに保存される docs/data.json。ページを作り直さなくても新しいものを読めるよう、まず raw から読む
+const SOURCES = [
+  "https://raw.githubusercontent.com/kous8770/aikatsu-shop-watch/main/docs/data.json",
+  "data.json",
+];
+const FAV_KEY = "aikatsu-shop-fav";
+let data = null, filter = "all", openKey = null;
+const fav = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
+const $ = (id) => document.getElementById(id);
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v);
+  }
+  for (const c of kids) if (c != null) e.append(c);
+  return e;
+}
+
+function chipClass(s) {
+  if (s.includes("弾") || s === "稼働中") return "chip run";
+  if (s.includes("カード切れ")) return "chip stop";
+  if (s === "一覧になし") return "chip gone";
+  return "chip off";
+}
+function chips(list) { return el("div", { class: "chips" }, ...list.map((s) => el("span", { class: chipClass(s), text: s }))); }
+
+function parseT(t) { const m = /^(\d+)-(\d+)-(\d+) (\d+):(\d+)/.exec(t || ""); return m ? new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5]) : null; }
+function jstNow() { const d = new Date(); return new Date(d.getTime() + (d.getTimezoneOffset() + 540) * 60000); }
+function ago(t) {
+  const d = parseT(t); if (!d) return "";
+  const min = Math.max(0, Math.round((jstNow() - d) / 60000));
+  if (min < 60) return `${min}分前`;
+  if (min < 60 * 48) return `${Math.floor(min / 60)}時間前`;
+  return `${Math.floor(min / 1440)}日前`;
+}
+function shortT(t) { const m = /^\d+-(\d+)-(\d+) (\d+:\d+)/.exec(t || ""); return m ? `${m[1]}/${m[2]} ${m[3]}` : t; }
+
+function prefs() { return [...new Set(data.stores.map((s) => s.pref).filter(Boolean))]; }
+function renderTabs() {
+  const opts = [["all", "すべて"], ...prefs().map((p) => [p, p]), ["run", "稼働中あり"], ["fav", "☆ いつもの"]];
+  $("tabs").replaceChildren(...opts.map(([v, label]) => {
+    const b = el("button", { class: "tab", type: "button", "aria-pressed": String(filter === v), text: label });
+    b.addEventListener("click", () => { filter = v; renderTabs(); renderList(); });
+    return b;
+  }));
+}
+
+function matches(s) {
+  const q = $("q").value.trim();
+  if (q && !(s.name + s.addr).includes(q)) return false;
+  if (filter === "fav") return fav.has(s.k);
+  if (filter === "run") return s.listed && s.now.some((x) => x.includes("弾") || x === "稼働中");
+  if (filter !== "all") return s.pref === filter;
+  return true;
+}
+
+function renderList() {
+  const shown = data.stores.filter(matches);
+  shown.sort((a, b) => (fav.has(b.k) - fav.has(a.k)) || (b.listed - a.listed));
+  $("list").replaceChildren(...(shown.length ? shown.map((s) => {
+    const card = el("div", { class: "store", tabindex: "0", role: "button" },
+      el("div", { class: "top" },
+        fav.has(s.k) ? el("span", { class: "star", text: "★" }) : null,
+        el("span", { class: "name", text: s.name }),
+        el("span", { class: "when", text: s.changed ? `${ago(s.changed)}に変化` : "" })),
+      el("div", { class: "addr", text: s.addr }),
+      chips(s.listed ? s.now : ["一覧になし"]));
+    const open = () => openStore(s.k);
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    return card;
+  }) : [el("div", { class: "empty", text: filter === "fav" ? "☆ いつもの店はまだありません。店を開いて ☆ を押すと加わります。" : "見つかりませんでした" })]));
+}
+
+function link(text, href) { return el("a", { href, target: "_blank", rel: "noopener", text }); }
+
+function openStore(k) {
+  const s = data.stores.find((x) => x.k === k); if (!s) return;
+  openKey = k;
+  $("dlg-name").textContent = s.name;
+  $("dlg-addr").textContent = s.addr;
+  const star = el("button", { type: "button", text: (fav.has(k) ? "★" : "☆") + " いつもの" });
+  star.addEventListener("click", () => {
+    fav.has(k) ? fav.delete(k) : fav.add(k);
+    localStorage.setItem(FAV_KEY, JSON.stringify([...fav]));
+    star.textContent = (fav.has(k) ? "★" : "☆") + " いつもの";
+    renderList();
+  });
+  const enc = encodeURIComponent;
+  $("dlg-links").replaceChildren(
+    link("場所を確認", `https://www.google.com/maps/search/?api=1&query=${enc(s.name + " " + s.addr)}`),
+    link("公式店舗検索", `https://dcd.aikatsu.com/encore/shoplist/list.php?free=${enc(s.name)}`),
+    link("店舗名で投稿検索", `https://search.yahoo.co.jp/realtime/search?p=${enc("アイカツ " + s.name)}`),
+    star);
+  const badge = $("dlg-badge");
+  badge.replaceChildren("変化確認 ", el("b", { text: ago(s.changed) || "—" }));
+  const rows = s.hist.length ? s.hist : [[s.changed, s.now]];
+  $("dlg-hist").replaceChildren(...rows.map(([t, list]) =>
+    el("tr", {}, el("td", { class: "t", text: shortT(t) }), el("td", {}, chips(list)))));
+  if (!$("dlg").open) $("dlg").showModal();
+  history.replaceState(null, "", "#" + k);
+}
+
+$("dlg-close").addEventListener("click", () => $("dlg").close());
+$("dlg").addEventListener("click", (e) => { if (e.target === $("dlg")) $("dlg").close(); });
+$("dlg").addEventListener("close", () => { openKey = null; history.replaceState(null, "", location.pathname + location.search); });
+$("q").addEventListener("input", renderList);
+
+async function load() {
+  for (const src of SOURCES) {
+    try {
+      const r = await fetch(src + "?t=" + Date.now(), { cache: "no-store" });
+      if (r.ok) return await r.json();
+    } catch (e) { /* 次を試す */ }
+  }
+  throw new Error("データを読めませんでした");
+}
+
+async function refresh() {
+  try {
+    data = await load();
+  } catch (e) {
+    $("meta").textContent = e.message; return;
+  }
+  $("meta").replaceChildren("公式サイトを最後に確認：", el("b", { text: shortT(data.checked_at) }), `（${ago(data.checked_at)}）・ ${data.stores.length}店`);
+  renderTabs(); renderList();
+  const k = openKey || location.hash.slice(1);
+  if (k) openStore(k);
+}
+refresh();
+setInterval(refresh, 5 * 60 * 1000);
+</script>
+</body>
+</html>

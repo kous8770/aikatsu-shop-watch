@@ -40,6 +40,11 @@ jobs:
           NOTIFY_TEST: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.test) == 'true' && '1' || '0' }}
         run: python3 watch.py
 
+      - name: Web ページのデータを作る
+        env:
+          STORES: ${{ secrets.STORES }}   # state.json に暗号化して覚えている店名を戻すため
+        run: python3 build_site.py || echo "Web ページのデータを作れませんでした（見張りには影響なし）"
+
       - name: 状態を保存する
         run: |
           if [ -n "$(git status --porcelain)" ]; then
@@ -48,6 +53,7 @@ jobs:
             git add state.json
             [ -f history.csv ] && git add history.csv
             [ -f status_log.csv ] && git add status_log.csv
+            [ -f docs/data.json ] && git add docs/data.json
             git commit -m "状態を更新"
             # 途中でプログラムや状態が更新されていても保存できるようにする。ぶつかったら、この回の保存は見送る
             if git pull --rebase -q; then
