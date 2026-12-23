@@ -13,7 +13,7 @@
    "n": "v25ERQwT8j072o/bEB43f8TlVt6NsamdRPNklq/RL2wm2vI49CAYznnKrKAdbuSTa3OcXZQbSGwMvkguYq7rzOEsuU+zK9vkoCD7V0qeJywtvgr5MOp8xF7bA48G0k95mmICkwSzyziXXZBp/v2jkg==",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "0456cd972c4bb4d3": {
@@ -663,7 +663,7 @@
    "n": "Vyr8oeSyKun2vAZ6LQkUbWfs1ZdSZNxDs0KSxCH5hZrXFRrzMlXcuhiOc96zUzGetH3KYkiNrNM0+XnWadVxZOjCmW0J9al+xWN/DhjoHi2LXOC5Mh6Em6ApVMNkanAFe8Av26Jc202HeOoEuv4=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中",
+    "1": "オフライン",
     "2": "稼働中"
    }
   },
@@ -1008,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-23 17:20",
+ "all_checked_at": "2026-12-23 17:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1531,7 +1531,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-23 17:00",
+  "bucket": "2026-12-23 17:30",
   "last_ts": 1798000977,
   "seen": [
    "2135597003950473283",
