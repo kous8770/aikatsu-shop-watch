@@ -13,7 +13,7 @@
    "n": "v25ERQwT8j072o/bEB43f8TlVt6NsamdRPNklq/RL2wm2vI49CAYznnKrKAdbuSTa3OcXZQbSGwMvkguYq7rzOEsuU+zK9vkoCD7V0qeJywtvgr5MOp8xF7bA48G0k95mmICkwSzyziXXZBp/v2jkg==",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "0456cd972c4bb4d3": {
@@ -665,7 +665,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "カード切れ停止中"
+    "2": "稼働中"
    }
   },
   "b1027dde52475c97": {
@@ -912,7 +912,7 @@
    "p": "愛知県",
    "s": {
     "1": "稼働中",
-    "2": "稼働中"
+    "2": "カード切れ停止中"
    }
   },
   "e858ec646f65d13c": {
@@ -953,7 +953,7 @@
    "n": "EapfR9pztyoLlPxpzUJHlpOO7oOAtH/8oAirYN67lk3i2dbbajF66YtRKdpFjEO9R13CgAO+dkay9fMTqi90buXUJdEn7xFNcmb5ANiy9kUjzBmPRmS56zNQB5p+bPijDP/LAjPc3P90oElKzeS4GMldl1wNGQpOvB1u",
    "p": "愛知県",
    "s": {
-    "1": "稼働中",
+    "1": "カード切れ停止中",
     "2": "稼働中"
    }
   },
@@ -1009,7 +1009,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-23 13:40",
+ "all_checked_at": "2026-12-23 13:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
