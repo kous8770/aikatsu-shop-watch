@@ -152,7 +152,7 @@
    "n": "Et7XQJKkErVOOoCAht4scDlQzS4iFOw3Dj6BhG3H5XexNSueODYOP/q4bFcz3XfsMeJD1GLHJ9f++XcfVbdcNvsFNG6wAhqE0MgYQiAmGuQVJFcd6KUyFYzgHkb/FYy9KNo0IBD997aFsIM=",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "30b03e5702eb6f69": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-24 17:20",
+ "all_checked_at": "2026-12-24 17:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1555,7 +1555,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-24 17:00",
+  "bucket": "2026-12-24 17:30",
   "last_ts": 1798000977,
   "seen": [
    "2135597003950473283",
