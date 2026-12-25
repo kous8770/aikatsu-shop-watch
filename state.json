@@ -82,7 +82,7 @@
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "1d8bfaf9aa7dee3b": {
@@ -436,7 +436,7 @@
    "n": "e946bMJN2Op6S8a3nuAnsQ6izLJfAXy7nqpSRA2jf6zDVLp7QuW5z1AYs4NhiSZNTRGIFZ15Pv4mJMMNy0KDE4xJ4lsncCZbdEM+jaIOWy1OE1qCQ2sGC/GuT/DDHwBkM8WhaBWuYdJ7tR8piGHUzGcOds3Vl43UX3KTerLuJmNVzKVzYd0=",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "7dedb5461944cf3e": {
@@ -826,7 +826,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -986,7 +986,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "fd78124ef5c6d41b": {
@@ -1006,7 +1006,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-25 23:50",
+ "all_checked_at": "2026-12-26 00:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1149,6 +1149,33 @@
    "オフライン",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-26 00:00",
+   "fc59e391aa15647a",
+   "1",
+   "カード切れ停止中",
+   "稼働中",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-26 00:00",
+   "1c5acdd156e549ff",
+   "1",
+   "稼働中",
+   "オフライン",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2026-12-26 00:00",
+   "d009c50cf3a0f33c",
+   "1",
+   "稼働中",
+   "カード切れ停止中",
+   "",
+   "状態が変わった"
   ]
  ],
  "queries": [
@@ -1230,7 +1257,7 @@
    "n": "1Jl7+yk1GWzqtOpd+qvpU3CgQ6ZEeGdcVXtlk9O1+vBF5nx4O1/nkSxzwGfi5CwPaVIBb2TJj3beUk6Nwg+pBXkCDxogwOPKG3F7hHEj23zFD5My6H/xF0+Qn6JyMEx67dJZ0jBLzvaiQdVOlRTZwMk=",
    "q": "573e4cc571566eae",
    "s": {
-    "1": "稼働中"
+    "1": "オフライン"
    }
   },
   "2150fe2da1c9e482": {
@@ -1541,7 +1568,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "q": "98504cca81d75840",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -1644,7 +1671,7 @@
    "n": "ZEZfCpLd46UCr8V7lYbnW0SfVGkFYN3Sd9J1cxervWA3zTUtrhqPQ0H1PJibbLij1z8UA5BVNx289YENNvqsjMpLxgFpIHa54g==",
    "q": "80eef005f12067ba",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   }
  },
