@@ -381,7 +381,7 @@
    }
   },
   "6e9af5dc0db84576": {
-   "listed": false,
+   "listed": true,
    "n": "5BBW0pXEKPIKBb3uXk3t5hAkkrJUdIEJ/KVBIAcpL5CyIpiBA+cUzcXpV91OtbJ5MrDcrHfPsdhOxabdBZvbSmuYh8y61npEyZSoXdk=",
    "p": "岐阜県",
    "s": {
@@ -459,7 +459,7 @@
    }
   },
   "820a08bea8821bc4": {
-   "listed": false,
+   "listed": true,
    "n": "UR1HfuXBY+vXfNrEuVKk6Ayq9bnmKuHm8uHuv4lO0qHmSOswRu6gAdULNJeylsDhcpqOqZsPRUMW4FVcVcicBtg+TrfmrQX+ADHWm5fZ2LXFEn1sDhT91YAYALAx2Ou0HKaqfFFRZZI=",
    "p": "愛知県",
    "s": {
@@ -585,12 +585,13 @@
    }
   },
   "9bd719a80c2d8165": {
-   "listed": false,
+   "listed": true,
    "n": "+/oBU9m48Eisob532WaA6oPGg65KUcMGIkHNwlngEOzXTAxU44HhqR2/Ob2Cqk1YRFDjKm+Sex+yaekU2pyuAoMYG4XOmfAcr0RbFDrSuKS0HnahIq6DVn4EIa1tkSKIqq3dGHoi48B+xcoxLso4nY8R52Dx05oartTka8mpug==",
    "p": "愛知県",
    "s": {
     "1": "オフライン",
-    "2": "オフライン"
+    "2": "オフライン",
+    "3": "オフライン"
    }
   },
   "9f97b61a87990e4d": {
@@ -687,11 +688,12 @@
    }
   },
   "b261a85e237778a0": {
-   "listed": false,
+   "listed": true,
    "n": "K2Od9IFC/cqIferfq8KHN5p2NeWrMBF9QlCDq6b8yWHCFvGF3HG67m7xvb2W/0V1I6cjoqkNOlnAoEBT8GdLLz7vWrnBy9+tbr6g/RACgQ08g4XLiB1roNn514CRNZPflQQTaP9LZibWC/Qsrkh5nnGi8cU1CTI=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "b38f99556e61ce12": {
@@ -830,11 +832,12 @@
    }
   },
   "d3ce31f58e2c9144": {
-   "listed": false,
+   "listed": true,
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "d62cc24f379cf3d7": {
@@ -880,11 +883,12 @@
    }
   },
   "dcab1163e1c5d97d": {
-   "listed": false,
+   "listed": true,
    "n": "/DluEUxJxoHHEtt4ZB92EnH4L/9aHB78d/vxramtGnFeqVYjpwVhHvTSaWSMzKEz61adL9/1M2RWHgXAuoghUdblfpnebheJOinaENVnP584zGT5NSrfo7vXwQbbj3Ap4liFL5/SuNt0jRlGpS3+tDgNI7FRMpM=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "オフライン",
+    "2": "オフライン"
    }
   },
   "e196d1f51636f89c": {
@@ -1006,7 +1010,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-26 00:10",
+ "all_checked_at": "2026-12-26 00:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1176,6 +1180,24 @@
    "カード切れ停止中",
    "",
    "状態が変わった"
+  ],
+  [
+   "2026-12-26 00:20",
+   "9bd719a80c2d8165",
+   "",
+   "2026-11-23 10:03:31",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
+  ],
+  [
+   "2026-12-26 00:20",
+   "d3ce31f58e2c9144",
+   "",
+   "2026-11-25 08:43:10",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
   ]
  ],
  "queries": [
@@ -1496,25 +1518,26 @@
     "2": "２弾・２弾",
     "3": "２弾・２弾"
    },
-   "gone_at": "2026-12-25 17:40",
-   "gone_m": {
-    "3": ""
-   },
    "kire_mark": [
     "3"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-23 10:03:31",
-    "2": ""
+    "2": "",
+    "3": ""
    },
-   "miss": 3,
+   "miss": 0,
    "n": "+/oBU9m48Eisob532WaA6oPGg65KUcMGIkHNwlngEOzXTAxU44HhqR2/Ob2Cqk1YRFDjKm+Sex+yaekU2pyuAoMYG4XOmfAcr0RbFDrSuKS0HnahIq6DVn4EIa1tkSKIqq3dGHoi48B+xcoxLso4nY8R52Dx05oartTka8mpug==",
    "q": "573e4cc571566eae",
    "s": {
     "1": "オフライン",
     "2": "オフライン",
     "3": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-23 10:03:31",
+    "since": "2026-12-26 00:20"
    }
   },
   "ab2a59ff205cbda4": {
@@ -1576,24 +1599,25 @@
     "1": "２弾・２弾",
     "2": "２弾・２弾"
    },
-   "gone_at": "2026-12-25 18:10",
-   "gone_m": {
-    "2": "2026-11-25 08:43:10"
-   },
    "kire_mark": [
     "1",
     "2"
    ],
-   "listed": false,
+   "listed": true,
    "m": {
-    "1": "2026-11-25 08:43:05"
+    "1": "2026-11-25 08:43:05",
+    "2": "2026-11-25 08:43:10"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "q": "3b2f29ed21a45173",
    "s": {
     "1": "オフライン",
     "2": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-25 08:43:10",
+    "since": "2026-12-26 00:20"
    }
   },
   "e196d1f51636f89c": {
