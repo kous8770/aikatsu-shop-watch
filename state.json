@@ -192,8 +192,8 @@
    "n": "Dmfg98EYZ448mkk1/v1eD1bCVZvH7XyuDJsO+sR7Jc3/pabcPNoVzUAsqw7WhRKQt+Asf699k5wnQzQszcfyTYpC1X2l3sVhwJDPuOTkPujkx52oXsgBtW44UcHeLXMdXdrBa65Mhyjv0JyHsvJTe4cj9WqPStJfrHkR1r468SGkSRRsuY7kEfrJ7ODJ",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "39b7bad74341449c": {
@@ -342,7 +342,7 @@
    "n": "5F0zuNBMTeh4RQfl9NVynVS+mklZfFybqr9YpK/3XkOeO56OUy9w//iBQB8pYgnhKK+uK4l/m3hAgL9yNoqFVxvoPNoMSFeDF74yxYt0W+zX64tE+JEG1yTux0Jyyb38yiTLlff4FIp9AcYpp/6hc12G+6GhnIo=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "オフライン"
    }
   },
@@ -579,9 +579,9 @@
    "n": "/M6VC0hED1KihOVK2+XgwgipeRxbztNmMD6z/8BYBoGTwrcmrU54uPEzHe0eRgHzQi/eoTMoZbYp6ZLO81qy+fTgblM3qpm95mngN5X7Vr4RwGlnCWP+qYziLBOWVLFzFjLAZKrwhdY+cWFShjeRrVhFSok=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン",
-    "3": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中",
+    "3": "稼働中"
    }
   },
   "9bd719a80c2d8165": {
@@ -599,7 +599,7 @@
    "n": "xAl2N5qoDpScFuwN/JG70wsRAlx2qS9nRWnoA1OoQRQ91E1Qa3YORb+5oaiFfvS120hiCfkk4WeLnJgmyag9izgEeqFqOOSomOTANDv+bySyc1yEqBlZ9L7WbrmbuT8HWnGeDxQuww==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "a036d3550f03d502": {
@@ -657,7 +657,7 @@
    "n": "xAjfYlBXMOJ9SsE7IoQXhhawlGwJuCeGP1Zwchw+m8agvid91Bzb6aw3Gviq+I2DkwrdLgbKSDnJ6vjQjaN/bUrv0AiWsZxLs9DQ/XWj7CBw+8Sfs+x23L17oyxCTxQrjxmutJCTymwdLLiA9Aog",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "b0fea615eb85a725": {
@@ -1010,12 +1010,12 @@
    }
   }
  },
- "all_checked_at": "2026-12-25 08:50",
+ "all_checked_at": "2026-12-25 09:00",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
  "fail_since": "",
- "hourly_last": "2026-12-25 08",
+ "hourly_last": "2026-12-25 09",
  "no_time": "2026-11-25 14:00",
  "pending": [],
  "pending_all": [],
@@ -1579,7 +1579,7 @@
   }
  },
  "yrt": {
-  "bucket": "2026-12-25 08:30",
+  "bucket": "2026-12-25 09:00",
   "last_ts": 1798000977,
   "seen": [
    "2135597003950473283",
