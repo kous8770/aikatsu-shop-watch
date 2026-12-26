@@ -168,7 +168,7 @@
    "n": "qNtyHgTtyDMMS/LIAer7aMNywAphzhrgsY1rLCmMkhp89DbZWQT9m1Vta2jY2Iw9KtRqtur70ATv7OJ2YfXpMwbHzNN0wkim66rDgZDGelnku7bzf79/fcg252hRALN4IlM=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "3366c07e20f06dc8": {
@@ -268,7 +268,7 @@
    "n": "A0N7CQ/WSbZ/aO6XMDUuMECk06NHz32AzB2V1UsEEVSCMnAu33MHf+pZgEtjiWpYIov7hKiLSG9s5wG4+pfZjCpKIh0LW7KVulMvvbIsfX2WWHGzvtg2uMDB0RE=",
    "p": "岐阜県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "4dbdb521e16d2dc4": {
@@ -309,7 +309,7 @@
    "n": "EiTfnK2ZKi6q65BOPcNSdavrzjjOIOkbtsGn9xb5QT89j4KknEO/4UYRe/t2ew==",
    "p": "愛知県",
    "s": {
-    "1": "稼働中"
+    "1": "カード切れ停止中"
    }
   },
   "591e39e6fa0a360b": {
@@ -631,7 +631,7 @@
    "p": "岐阜県",
    "s": {
     "1": "稼働中",
-    "2": "オフライン"
+    "2": "稼働中"
    }
   },
   "aae49bfb2df02881": {
@@ -826,7 +826,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "p": "愛知県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -936,7 +936,7 @@
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "f35f1d40b00a3237": {
@@ -1008,7 +1008,7 @@
    }
   }
  },
- "all_checked_at": "2026-12-26 15:40",
+ "all_checked_at": "2026-12-26 15:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1386,9 +1386,6 @@
    "c": {
     "1": "２弾・２弾"
    },
-   "kire_mark": [
-    "1"
-   ],
    "listed": true,
    "m": {
     "1": "2026-11-23 10:03:25"
@@ -1397,7 +1394,7 @@
    "n": "4cbI9cLZpN9S/jbAeWt8d0yDHRTfOMvnPIOpQaEJ19NLXWamsyiYcqimXlm22GWvfAo8hSa6BNvo",
    "q": "98504cca81d75840",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "稼働中"
    }
   },
   "d3ce31f58e2c9144": {
@@ -1454,7 +1451,7 @@
    "n": "xsYuyyS0WQBNEiFqy0YKHAmGVk1fznP1kIT4dScikbseg6gPx0XA/xwBriDxHMtk9wTFnN79Y4q5vhhbdfHuGcjPZl3Y95Ad4dH7BTRSfosxLVp0sVXTpiminjWjEia3de2cGrnRSTRSedhOQbV2v8fxfoSdq+BtWZh5SB2EQnRhTGzNQCU=",
    "q": "0c2ffad614ce9fe8",
    "s": {
-    "1": "オフライン"
+    "1": "稼働中"
    }
   },
   "f7e4190e4845b1aa": {
