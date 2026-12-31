@@ -453,7 +453,7 @@
    "n": "VZA1wgxFEynnYKh0tSUsqWtSKXUFYa89lMb7RE9sVGUvPZ6JFr3WwheBCvOfOdbCxu/y8pMvfxlxZ3+Vq6yQW44eDxOQATFrZa2IBBaWWuKur9ZtuVmA9fZFVAmMEA==",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "オフライン",
     "3": "オフライン"
    }
@@ -835,8 +835,8 @@
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "p": "愛知県",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "d62cc24f379cf3d7": {
@@ -1010,7 +1010,7 @@
    }
   }
  },
- "all_checked_at": "2027-01-01 06:40",
+ "all_checked_at": "2027-01-01 06:50",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1315,6 +1315,33 @@
    "オフライン",
    "",
    "状態が変わった"
+  ],
+  [
+   "2027-01-01 06:50",
+   "8151ddfbc058bf90",
+   "1",
+   "オフライン",
+   "稼働中",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2027-01-01 06:50",
+   "d3ce31f58e2c9144",
+   "1",
+   "オフライン",
+   "稼働中",
+   "",
+   "状態が変わった"
+  ],
+  [
+   "2027-01-01 06:50",
+   "d3ce31f58e2c9144",
+   "2",
+   "オフライン",
+   "稼働中",
+   "",
+   "状態が変わった"
   ]
  ],
  "queries": [
@@ -1592,7 +1619,7 @@
    "n": "VZA1wgxFEynnYKh0tSUsqWtSKXUFYa89lMb7RE9sVGUvPZ6JFr3WwheBCvOfOdbCxu/y8pMvfxlxZ3+Vq6yQW44eDxOQATFrZa2IBBaWWuKur9ZtuVmA9fZFVAmMEA==",
    "q": "3b2f29ed21a45173",
    "s": {
-    "1": "オフライン",
+    "1": "稼働中",
     "2": "オフライン",
     "3": "オフライン"
    }
@@ -1717,8 +1744,8 @@
    "n": "d81XIbDNCHYxda6y0cs6yleraYWZCfVUiYbOhQpIvbigiUtLFMXpXVo0ARmBY5xiJoBN7+qYl6NqnrT31suoypOxR0WSjQ5x06C+0179fW4hPU+1CpacPfNqyT/QBm0pwDgyXglcvpTc66JV4bmEJAKH4N7ovSexqZzVaEEygmUPulLiO/CMVdOCaM1J/6qSRu7nBpIE76c=",
    "q": "3b2f29ed21a45173",
    "s": {
-    "1": "オフライン",
-    "2": "オフライン"
+    "1": "稼働中",
+    "2": "稼働中"
    }
   },
   "e196d1f51636f89c": {
