@@ -172,7 +172,7 @@
    }
   },
   "3366c07e20f06dc8": {
-   "listed": false,
+   "listed": true,
    "n": "Re6LKPhq5MXzw+RYjnafo0+I/1jyJ5Jnip/WUSuJVh+SRQWUSlDBikKgj4MyYGUws2txRy/s42o+DSonWw4+LyBAkgqz010Pbc200kVloIWC9tr3Z/rgyrLxD+Jvm0Kg/yOP7oV/m/mTEKdUVA==",
    "p": "愛知県",
    "s": {
@@ -533,7 +533,7 @@
    }
   },
   "9230a9ef225928a4": {
-   "listed": false,
+   "listed": true,
    "n": "XuCN5yEkwx1VrbrrFlNjm8noBt7I6exIsZuWUBCm96o6o6uZGnOSh+HZ09+WgffLW3bs8sjahDtSnC1JQG0OsavkKW3p3wWOaGnXPh8VebaZoWc=",
    "p": "岐阜県",
    "s": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2027-01-02 00:10",
+ "all_checked_at": "2027-01-02 00:20",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1235,6 +1235,15 @@
    "カード切れ停止中",
    "",
    "状態が変わった"
+  ],
+  [
+   "2027-01-02 00:20",
+   "9230a9ef225928a4",
+   "",
+   "2026-11-24 04:23:03",
+   "",
+   "",
+   "一覧に戻った（稼働中なし）"
   ]
  ],
  "queries": [
@@ -1539,16 +1548,19 @@
    "c": {
     "1": "２弾・２弾"
    },
-   "gone_at": "2027-01-01 23:10",
-   "listed": false,
+   "listed": true,
    "m": {
     "1": "2026-11-24 04:23:03"
    },
-   "miss": 3,
+   "miss": 0,
    "n": "XuCN5yEkwx1VrbrrFlNjm8noBt7I6exIsZuWUBCm96o6o6uZGnOSh+HZ09+WgffLW3bs8sjahDtSnC1JQG0OsavkKW3p3wWOaGnXPh8VebaZoWc=",
    "q": "085cc47680a3b8d8",
    "s": {
     "1": "オフライン"
+   },
+   "wait_run": {
+    "before": "2026-11-24 04:23:03",
+    "since": "2027-01-02 00:20"
    }
   },
   "9bd719a80c2d8165": {
