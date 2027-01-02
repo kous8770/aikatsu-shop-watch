@@ -385,7 +385,7 @@
    "n": "5BBW0pXEKPIKBb3uXk3t5hAkkrJUdIEJ/KVBIAcpL5CyIpiBA+cUzcXpV91OtbJ5MrDcrHfPsdhOxabdBZvbSmuYh8y61npEyZSoXdk=",
    "p": "岐阜県",
    "s": {
-    "1": "カード切れ停止中"
+    "1": "オフライン"
    }
   },
   "71f184464dbd8867": {
@@ -1011,7 +1011,7 @@
    }
   }
  },
- "all_checked_at": "2027-01-02 12:20",
+ "all_checked_at": "2027-01-02 12:30",
  "all_started": "2026-11-25 13:03",
  "all_v2": "2026-11-25 14:10",
  "fail": 0,
@@ -1509,7 +1509,7 @@
   }
  },
  "yrt": {
-  "bucket": "2027-01-02 12:00",
+  "bucket": "2027-01-02 12:30",
   "last_ts": 1798812153,
   "seen": [
    "2138450312734347598",
